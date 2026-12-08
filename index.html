@@ -3,89 +3,93 @@
 <html lang="uz">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>POYABZAL B2B</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f5f8;color:#182230}
-header{background:#10243a;color:white;padding:22px 16px}
-header h1{margin:0;font-size:25px}
-header p{margin:7px 0 0;color:#cbd5e1}
-main{max-width:750px;margin:auto;padding:18px}
-.welcome{background:#173c5c;color:white;padding:25px;border-radius:15px}
-.welcome h2{font-size:25px;margin:0 0 10px}
-.section{background:white;margin-top:16px;padding:18px;border-radius:13px}
-.section h3{margin-top:0}
-input,select,button{width:100%;padding:13px;margin:7px 0;border-radius:8px;font-size:15px}
-input,select{border:1px solid #ccd4df;background:white}
-button{border:0;background:#1769aa;color:white;font-weight:bold}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.menu button{background:#e8f1f8;color:#173c5c;min-height:65px}
-.note{font-size:13px;color:#64748b}
-footer{text-align:center;padding:25px;color:#64748b}
+body{margin:0;font-family:Arial;background:#f1f4f8;color:#182536}
+header{background:#102b45;color:white;padding:22px}
+main{max-width:500px;margin:25px auto;padding:15px}
+.card{background:white;padding:22px;border-radius:14px}
+h2{margin-top:0;color:#173c5c}
+input,select,button{width:100%;padding:14px;margin:8px 0;box-sizing:border-box;border-radius:8px;font-size:16px}
+input,select{border:1px solid #ccd4df}
+button{background:#1769aa;color:white;border:0;font-weight:bold}
+#message{font-size:14px;line-height:1.5}
 </style>
 </head>
 <body>
-
 <header>
 <h1>POYABZAL B2B</h1>
-<p>Oyoq kiyim savdosi va ishlab chiqarish platformasi</p>
+<p>Poyabzal savdosi va ishlab chiqarish platformasi</p>
 </header>
 
 <main>
-<div class="welcome">
-<h2>Platformaga xush kelibsiz!</h2>
-<p>Ishlab chiqaruvchi, ulgurji sotuvchi va xaridorlar uchun yagona maydon.</p>
-</div>
-
-<div class="section">
-<h3>Ro‘yxatdan o‘tish</h3>
-<input id="name" placeholder="Ismingiz yoki kompaniya nomi">
-<input id="phone" type="tel" placeholder="Telefon raqamingiz">
-<select id="role">
+<div class="card">
+<h2>Ro‘yxatdan o‘tish</h2>
+<form id="registerForm">
+<input id="name" placeholder="Ismingiz yoki kompaniya nomi" required>
+<input id="phone" type="tel" placeholder="Telefon raqamingiz" required>
+<input id="email" type="email" placeholder="Email manzilingiz" required>
+<input id="password" type="password" placeholder="Parol (kamida 6 belgi)" minlength="6" required>
+<select id="role" required>
 <option value="">Faoliyat turini tanlang</option>
 <option value="manufacturer">Ishlab chiqaruvchi</option>
 <option value="seller">Ulgurji sotuvchi</option>
 <option value="buyer">Xaridor</option>
 <option value="worker">Ishchi</option>
 </select>
-<button type="button" onclick="register()">Davom etish</button>
-<p class="note">Ro‘yxatdan o‘tish funksiyasi keyingi bosqichda ulanadi.</p>
-</div>
-
-<div class="section">
-<h3>Platforma bo‘limlari</h3>
-<div class="menu">
-<button>Mahsulotlar</button>
-<button>Ishlab chiqaruvchilar</button>
-<button>Ulgurji sotuvchilar</button>
-<button>Ishchilar</button>
-<button>Reklama</button>
-<button>Shaxsiy kabinet</button>
-</div>
-</div>
-
-<div class="section">
-<h3>POYABZAL B2B maqsadi</h3>
-<p>O‘zbekiston va Markaziy Osiyodagi poyabzal ishlab chiqaruvchilar, sotuvchilar va xaridorlarni birlashtirish.</p>
-<p>Mahsulotlar, buyurtmalar, hisob-kitoblar va ishonchli hamkorlik — barchasi bir platformada.</p>
+<button type="submit" id="submitBtn">Ro‘yxatdan o‘tish</button>
+</form>
+<p id="message"></p>
 </div>
 </main>
 
-<footer>POYABZAL B2B © 2026</footer>
+<script type="module">
+import { createClient } from
+'https://esm.sh/@supabase/supabase-js@2';
 
-<script>
-function register(){
- const name=document.getElementById('name').value.trim();
- const phone=document.getElementById('phone').value.trim();
- const role=document.getElementById('role').value;
- if(!name||!phone||!role){
-  alert("Barcha maydonlarni to‘ldiring");
-  return;
- }
- alert("Ro‘yxatdan o‘tish tizimi keyingi bosqichda ulanadi.");
-}
+const SUPABASE_URL = "https://iuzgckadqmeoyvdscrsq.supabase.co";
+const SUPABASE_ANON_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1emdja2FkcW1lb3l2ZHNjcnNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MzQxNzksImV4cCI6MjExMjMxMDE3OX0.WAU-Z1dwYYPVoJGa9R2H3fEpSrLNOd7inUypFgF-bQE;
+
+const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+const form = document.getElementById("registerForm");
+const message = document.getElementById("message");
+const button = document.getElementById("submitBtn");
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const full_name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+  const role = document.getElementById("role").value;
+
+  button.disabled = true;
+  button.textContent = "Tekshirilmoqda...";
+  message.textContent = "";
+
+  const { data, error } = await db.auth.signUp({
+    email,
+    password,
+    options: {
+      data: { full_name, phone, role }
+    }
+  });
+
+  button.disabled = false;
+  button.textContent = "Ro‘yxatdan o‘tish";
+
+  if (error) {
+    message.textContent = "Xatolik: " + error.message;
+    return;
+  }
+
+  message.textContent = data.session
+    ? "Ro‘yxatdan o‘tish muvaffaqiyatli!"
+    : "Hisob yaratildi. Email manzilingizni tasdiqlash uchun pochtangizni tekshiring.";
+});
 </script>
-
 </body>
 </html>
