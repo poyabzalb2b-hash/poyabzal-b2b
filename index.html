@@ -6,15 +6,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>POYABZAL B2B</title>
 <style>
-body{margin:0;font-family:Arial;background:#f1f4f8;color:#182536}
+body{font-family:Arial;background:#f1f4f8;margin:0;color:#183047}
 header{background:#102b45;color:white;padding:22px}
 main{max-width:500px;margin:25px auto;padding:15px}
 .card{background:white;padding:22px;border-radius:14px}
-h2{margin-top:0;color:#173c5c}
 input,select,button{width:100%;padding:14px;margin:8px 0;box-sizing:border-box;border-radius:8px;font-size:16px}
 input,select{border:1px solid #ccd4df}
 button{background:#1769aa;color:white;border:0;font-weight:bold}
-#message{font-size:14px;line-height:1.5}
+#message{line-height:1.5;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -22,7 +21,6 @@ button{background:#1769aa;color:white;border:0;font-weight:bold}
 <h1>POYABZAL B2B</h1>
 <p>Poyabzal savdosi va ishlab chiqarish platformasi</p>
 </header>
-
 <main>
 <div class="card">
 <h2>Ro‘yxatdan o‘tish</h2>
@@ -30,7 +28,7 @@ button{background:#1769aa;color:white;border:0;font-weight:bold}
 <input id="name" placeholder="Ismingiz yoki kompaniya nomi" required>
 <input id="phone" type="tel" placeholder="Telefon raqamingiz" required>
 <input id="email" type="email" placeholder="Email manzilingiz" required>
-<input id="password" type="password" placeholder="Parol (kamida 6 belgi)" minlength="6" required>
+<input id="password" type="password" minlength="6" placeholder="Parol (kamida 6 belgi)" required>
 <select id="role" required>
 <option value="">Faoliyat turini tanlang</option>
 <option value="manufacturer">Ishlab chiqaruvchi</option>
@@ -38,18 +36,17 @@ button{background:#1769aa;color:white;border:0;font-weight:bold}
 <option value="buyer">Xaridor</option>
 <option value="worker">Ishchi</option>
 </select>
-<button type="submit" id="submitBtn">Ro‘yxatdan o‘tish</button>
+<button id="submitBtn" type="submit">Ro‘yxatdan o‘tish</button>
 </form>
 <p id="message"></p>
 </div>
 </main>
 
 <script type="module">
-import { createClient } from
-'https://esm.sh/@supabase/supabase-js@2';
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
 const SUPABASE_URL = "https://iuzgckadqmeoyvdscrsq.supabase.co";
-const SUPABASE_ANON_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1emdja2FkcW1lb3l2ZHNjcnNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MzQxNzksImV4cCI6MjExMjMxMDE3OX0.WAU-Z1dwYYPVoJGa9R2H3fEpSrLNOd7inUypFgF-bQE;
+const SUPABASE_ANON_KEY =eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1emdja2FkcW1lb3l2ZHNjcnNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MzQxNzksImV4cCI6MjExMjMxMDE3OX0.WAU-Z1dwYYPVoJGa9R2H3fEpSrLNOd7inUypFgF-bQE ;
 
 const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
@@ -57,8 +54,8 @@ const form = document.getElementById("registerForm");
 const message = document.getElementById("message");
 const button = document.getElementById("submitBtn");
 
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
+form.addEventListener("submit", async function(event) {
+  event.preventDefault();
 
   const full_name = document.getElementById("name").value.trim();
   const phone = document.getElementById("phone").value.trim();
@@ -67,36 +64,31 @@ form.addEventListener("submit", async (e) => {
   const role = document.getElementById("role").value;
 
   button.disabled = true;
-  button.textContent = "Tekshirilmoqda...";
+  button.textContent = "Kuting...";
   message.textContent = "";
 
-  const { data, error } = await db.auth.signUp({
-    email,
-    password,
-    options: {
-      data: { full_name, phone, role }
-    }
-  });
+  try {
+    const { data, error } = await db.auth.signUp({
+      email: email,
+      password: password,
+      options: {
+        data: { full_name: full_name, phone: phone, role: role }
+      }
+    });
 
-  button.disabled = false;
-  button.textContent = "Ro‘yxatdan o‘tish";
+    if (error) throw error;
 
-  if (error) {
-    message.textContent = "Xatolik: " + error.message;
-    return;
+    message.textContent = data.session
+      ? "Hisob yaratildi! Ro‘yxatdan o‘tish muvaffaqiyatli."
+      : "Hisob yaratildi. Emailingizni tekshiring va tasdiqlang.";
+
+  } catch (error) {
+    message.textContent = "XATOLIK: " + error.message;
+  } finally {
+    button.disabled = false;
+    button.textContent = "Ro‘yxatdan o‘tish";
   }
-
-  message.textContent = data.session
-    ? "Ro‘yxatdan o‘tish muvaffaqiyatli!"
-    : "Hisob yaratildi. Email manzilingizni tasdiqlash uchun pochtangizni tekshiring.";
 });
 </script>
-<script type="module">
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
-
-const SUPABASE_URL = "https://iuzgckadqmeoyvdscrsq.supabase.co";
-const SUPABASE_ANON_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1emdja2FkcW1lb3l2ZHNjcnNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MzQxNzksImV4cCI6MjExMjMxMDE3OX0.WAU-Z1dwYYPVoJGa9R2H3fEpSrLNOd7inUypFgF-bQE;
-
-const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-</script></body>
+</body>
 </html>
