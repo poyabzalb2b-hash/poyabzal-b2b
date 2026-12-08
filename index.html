@@ -1,1 +1,91 @@
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1emdja2FkcW1lb3l2ZHNjcnNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MzQxNzksImV4cCI6MjExMjMxMDE3OX0.WAU-Z1dwYYPVoJGa9R2H3fEpSrLNOd7inUypFgF-bQE';
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POYABZAL B2B</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f5f8;color:#182230}
+header{background:#10243a;color:white;padding:22px 16px}
+header h1{margin:0;font-size:25px}
+header p{margin:7px 0 0;color:#cbd5e1}
+main{max-width:750px;margin:auto;padding:18px}
+.welcome{background:#173c5c;color:white;padding:25px;border-radius:15px}
+.welcome h2{font-size:25px;margin:0 0 10px}
+.section{background:white;margin-top:16px;padding:18px;border-radius:13px}
+.section h3{margin-top:0}
+input,select,button{width:100%;padding:13px;margin:7px 0;border-radius:8px;font-size:15px}
+input,select{border:1px solid #ccd4df;background:white}
+button{border:0;background:#1769aa;color:white;font-weight:bold}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.menu button{background:#e8f1f8;color:#173c5c;min-height:65px}
+.note{font-size:13px;color:#64748b}
+footer{text-align:center;padding:25px;color:#64748b}
+</style>
+</head>
+<body>
+
+<header>
+<h1>POYABZAL B2B</h1>
+<p>Oyoq kiyim savdosi va ishlab chiqarish platformasi</p>
+</header>
+
+<main>
+<div class="welcome">
+<h2>Platformaga xush kelibsiz!</h2>
+<p>Ishlab chiqaruvchi, ulgurji sotuvchi va xaridorlar uchun yagona maydon.</p>
+</div>
+
+<div class="section">
+<h3>Ro‘yxatdan o‘tish</h3>
+<input id="name" placeholder="Ismingiz yoki kompaniya nomi">
+<input id="phone" type="tel" placeholder="Telefon raqamingiz">
+<select id="role">
+<option value="">Faoliyat turini tanlang</option>
+<option value="manufacturer">Ishlab chiqaruvchi</option>
+<option value="seller">Ulgurji sotuvchi</option>
+<option value="buyer">Xaridor</option>
+<option value="worker">Ishchi</option>
+</select>
+<button type="button" onclick="register()">Davom etish</button>
+<p class="note">Ro‘yxatdan o‘tish funksiyasi keyingi bosqichda ulanadi.</p>
+</div>
+
+<div class="section">
+<h3>Platforma bo‘limlari</h3>
+<div class="menu">
+<button>Mahsulotlar</button>
+<button>Ishlab chiqaruvchilar</button>
+<button>Ulgurji sotuvchilar</button>
+<button>Ishchilar</button>
+<button>Reklama</button>
+<button>Shaxsiy kabinet</button>
+</div>
+</div>
+
+<div class="section">
+<h3>POYABZAL B2B maqsadi</h3>
+<p>O‘zbekiston va Markaziy Osiyodagi poyabzal ishlab chiqaruvchilar, sotuvchilar va xaridorlarni birlashtirish.</p>
+<p>Mahsulotlar, buyurtmalar, hisob-kitoblar va ishonchli hamkorlik — barchasi bir platformada.</p>
+</div>
+</main>
+
+<footer>POYABZAL B2B © 2026</footer>
+
+<script>
+function register(){
+ const name=document.getElementById('name').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const role=document.getElementById('role').value;
+ if(!name||!phone||!role){
+  alert("Barcha maydonlarni to‘ldiring");
+  return;
+ }
+ alert("Ro‘yxatdan o‘tish tizimi keyingi bosqichda ulanadi.");
+}
+</script>
+
+</body>
+</html>
