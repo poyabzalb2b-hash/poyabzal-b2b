@@ -1,118 +1,187 @@
-<!DOCTYPE html>
-<html lang="uz" data-theme="dark">
+<!doctype html>
+<html lang="uz">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050806">
-<title>POYABZAL B2B — Oyoq kiyim sanoati uchun yagona platforma</title>
-<style>
-:root{--bg:#050806;--panel:#0b110d;--panel2:#101a13;--line:#203b29;--green:#39ff14;--green2:#a4ff8c;--muted:#9aab9e;--white:#f4fff5;--danger:#ff6565;--gold:#ffd65a;--radius:18px;--shadow:0 0 24px #39ff141c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 20% -10%,#12301a 0,transparent 35%),var(--bg);color:var(--white);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.hidden{display:none!important}.muted{color:var(--muted)}.green{color:var(--green)}.small{font-size:12px}.wrap{max-width:1440px;margin:auto;padding:0 18px}
-.topbar{position:sticky;top:0;z-index:30;background:#050806ed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.topinner{min-height:70px;display:flex;align-items:center;gap:16px;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:950;letter-spacing:.4px;font-size:20px}.brandmark{width:42px;height:42px;border:1px solid var(--green);border-radius:14px;display:grid;place-items:center;color:var(--green);box-shadow:0 0 18px #39ff1455;font-size:23px}.brand b{color:var(--green)}.topactions{display:flex;align-items:center;gap:8px}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--white);padding:10px 14px;border-radius:12px;font-weight:750}.btn:hover{border-color:var(--green);box-shadow:var(--shadow)}.btn.primary{background:var(--green);color:#041006;border-color:var(--green)}.btn.ghost{background:transparent}.btn.danger{border-color:#6b2929;color:#ff9b9b}.iconbtn{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--green);font-size:18px}.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;padding-top:18px}.sidebar{align-self:start;position:sticky;top:88px;max-height:calc(100vh - 104px);overflow:auto;background:linear-gradient(160deg,#0b150e,#070b08);border:1px solid var(--line);border-radius:20px;padding:12px}.sidegroup{margin-bottom:15px}.sidehead{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#78917e;padding:8px 10px}.navbtn{display:flex;align-items:center;gap:10px;width:100%;padding:10px;border:0;border-radius:11px;background:transparent;color:#dce9de;text-align:left;margin:2px 0}.navbtn:hover,.navbtn.active{background:#17331d;color:var(--green)}.navbtn .ico{width:22px;text-align:center}.main{min-width:0;padding-bottom:80px}.hero{position:relative;overflow:hidden;border:1px solid #2d6a37;border-radius:24px;padding:28px;background:linear-gradient(115deg,#102d18,#07110a 62%,#173d1c);box-shadow:0 0 35px #39ff1418}.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #39ff1433;border-radius:50%;right:-80px;top:-130px;box-shadow:0 0 0 25px #39ff1409,0 0 0 55px #39ff1408}.hero h1{font-size:clamp(25px,4vw,42px);line-height:1.1;margin:8px 0 12px;max-width:720px}.hero p{color:#c2d5c5;max-width:680px}.eyebrow{color:var(--green);font-weight:900;letter-spacing:1.6px;font-size:11px}.heroactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.section{margin-top:22px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.sectionhead h2{margin:0;font-size:21px}.sectionhead p{margin:3px 0 0;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#0e1711,#080d09);border:1px solid var(--line);border-radius:var(--radius);padding:15px;min-width:0}.card:hover{border-color:#397d43}.stat{font-size:25px;font-weight:950;color:var(--green)}.statlabel{font-size:12px;color:var(--muted)}.tile{display:flex;align-items:center;gap:12px;min-height:82px}.tileicon{width:44px;height:44px;border-radius:14px;background:#16331c;border:1px solid #2c6337;display:grid;place-items:center;color:var(--green);font-size:21px;flex:none}.tile h3{font-size:14px;margin:0 0 3px}.tile p{font-size:11px;color:var(--muted);margin:0}.product{overflow:hidden;padding:0}.productpic{height:120px;background:radial-gradient(circle at 50% 45%,#285333,#101b13 60%,#080d09);display:grid;place-items:center;font-size:48px}.productbody{padding:12px}.productbody h3{margin:0 0 4px;font-size:14px}.price{color:var(--green);font-weight:900}.tag{display:inline-flex;align-items:center;border:1px solid #32623a;color:var(--green2);background:#102016;border-radius:999px;padding:3px 8px;font-size:10px;font-weight:800}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.field{width:100%;background:#070c08;color:var(--white);border:1px solid #29412e;border-radius:11px;padding:11px;outline:none}.field:focus{border-color:var(--green);box-shadow:0 0 0 3px #39ff1418}.toolbar .field{width:auto;min-width:150px;flex:1}.panel{background:#0a100c;border:1px solid var(--line);border-radius:18px;padding:16px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px}th,td{text-align:left;padding:11px;border-bottom:1px solid #1d3022;font-size:13px}th{color:var(--green);font-size:11px;text-transform:uppercase;letter-spacing:.7px}.pill{border-radius:30px;padding:4px 9px;font-size:11px;background:#18351e;color:var(--green2)}.pill.warn{background:#392c13;color:#ffd77c}.pill.red{background:#381a1a;color:#ffaaaa}.banner{border:1px solid #3d873f;background:linear-gradient(100deg,#1c5b27,#0d2412);padding:18px;border-radius:18px;display:flex;align-items:center;justify-content:space-between;gap:15px}.banner strong{font-size:18px}.screen{display:none}.screen.active{display:block;animation:fade .18s ease}@keyframes fade{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}.screen-title{margin:0 0 5px;font-size:26px}.screen-desc{color:var(--muted);margin:0 0 18px;font-size:13px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.formrow{display:flex;flex-direction:column;gap:6px}.formrow label{font-size:12px;color:#b8c9bb}.formrow.full{grid-column:1/-1}textarea.field{min-height:90px;resize:vertical}.notice{padding:12px;border:1px dashed #3b7542;border-radius:13px;color:#c4d9c7;background:#0b180e;font-size:12px}.profilehead{display:flex;align-items:center;gap:14px}.avatar{width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,#285c33,#101a13);border:2px solid var(--green);display:grid;place-items:center;font-size:30px}.bottomnav{display:none}.modalback{position:fixed;inset:0;background:#000b;z-index:60;display:none;align-items:center;justify-content:center;padding:16px}.modalback.show{display:flex}.modal{width:min(560px,100%);max-height:90vh;overflow:auto;background:#0b130d;border:1px solid #3c7843;border-radius:20px;padding:20px;box-shadow:0 0 50px #39ff1425}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0}.close{background:none;border:0;color:white;font-size:25px}.footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;color:var(--muted);font-size:12px}.security{border:1px solid #3c8045;background:radial-gradient(circle at center,#15341c,#070d09 65%);text-align:center;padding:30px;border-radius:22px}.shield{font-size:65px;color:var(--green);text-shadow:0 0 25px #39ff14}.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;text-align:left;max-width:650px;margin:20px auto}.check{padding:10px;background:#0c180f;border-radius:10px}.check b{color:var(--green);margin-right:8px}.mobileonly{display:none}
-@media(max-width:1050px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:220px minmax(0,1fr)}}
-@media(max-width:720px){.wrap{padding:0 12px}.topinner{min-height:60px}.brand{font-size:16px}.topactions .desktop{display:none}.layout{display:block;padding-top:12px}.sidebar{display:none}.hero{padding:22px 18px}.grid,.grid3{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card{padding:12px}.product{padding:0}.productpic{height:100px}.sectionhead h2{font-size:18px}.screen-title{font-size:23px}.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:40;display:flex;justify-content:space-around;background:#050806f5;border-top:1px solid #315b37;padding:7px 3px calc(7px + env(safe-area-inset-bottom));backdrop-filter:blur(12px)}.bottomnav button{border:0;background:none;color:#a8b9ab;font-size:10px;display:grid;gap:2px;justify-items:center}.bottomnav button span:first-child{font-size:18px}.bottomnav button.active{color:var(--green)}.formgrid{grid-template-columns:1fr}.formrow.full{grid-column:auto}.banner{align-items:flex-start;flex-direction:column}.checklist{grid-template-columns:1fr}.mobileonly{display:block}}
-@media(max-width:390px){.grid,.grid3{grid-template-columns:1fr}.topactions{gap:4px}.iconbtn{width:36px;height:36px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b09">
+  <title>POYABZAL B2B</title>
+  <style>
+    :root{--bg:#080b09;--panel:#111713;--panel2:#17211a;--green:#39ff14;--muted:#a8b4aa;--line:#26352a}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 20% 0%,#17351c 0,transparent 35%),var(--bg);color:#f5fff6;font:15px system-ui,Arial,sans-serif}
+    button,input,textarea,select{font:inherit} .wrap{max-width:1050px;margin:auto;padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+    .logo{font-size:22px;font-weight:900;letter-spacing:1px}.logo span{color:var(--green)} .tag{color:var(--muted);font-size:12px}
+    .btn{border:1px solid var(--green);background:var(--green);color:#071007;font-weight:800;border-radius:10px;padding:11px 15px;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--green)} .btn:disabled{opacity:.5;cursor:not-allowed}
+    .hero{padding:35px 0 24px}.hero h1{font-size:clamp(28px,6vw,48px);line-height:1.08;margin:0 0 12px}.hero h1 span{color:var(--green)}
+    .hero p{color:var(--muted);max-width:650px;line-height:1.6}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+    .card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 10px 30px #0005}
+    h2{font-size:19px;margin:0 0 14px} label{display:block;color:var(--muted);font-size:13px;margin:10px 0 5px}
+    input,textarea,select{width:100%;background:#080d09;color:#fff;border:1px solid #344638;border-radius:9px;padding:11px;outline:none}
+    input:focus,textarea:focus,select:focus{border-color:var(--green)} textarea{min-height:75px;resize:vertical}
+    .row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1}.roles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:9px 0}
+    .roles label{margin:0;background:#0a100b;border:1px solid var(--line);padding:9px;border-radius:8px;color:#e8f2e9}
+    .roles input{width:auto;margin-right:6px;accent-color:var(--green)}
+    .hidden{display:none!important}.status{margin:12px 0;padding:10px 12px;border-radius:9px;background:#142019;color:#dfffe2;border:1px solid var(--line);white-space:pre-wrap}
+    .status.error{border-color:#8d3434;background:#281313;color:#ffdada}.muted{color:var(--muted)}
+    .listing{border:1px solid var(--line);padding:13px;border-radius:12px;background:#0b110d;margin-top:10px}
+    .listing strong{color:var(--green)} .small{font-size:12px;color:var(--muted)}
+    footer{padding:28px 0;color:var(--muted);font-size:12px;text-align:center}
+    @media(max-width:600px){.wrap{padding:14px}.hero{padding-top:26px}header{align-items:flex-start}.roles{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap topinner">
-<a class="brand" href="#" data-go="home"><span class="brandmark">👟</span><span>POYABZAL <b>B2B</b><small class="small muted" style="display:block;letter-spacing:2px">SINCE 2026</small></span></a>
-<div class="topactions"><button class="btn ghost desktop" data-go="messenger">✉ Messenger</button><button class="btn ghost desktop" data-go="notifications">🔔 <span id="notifCount">3</span></button><button class="btn" id="langBtn">UZ ▾</button><button class="btn primary" data-go="profile">Kirish / Profil</button></div>
-</div></header>
-<div class="wrap layout">
-<aside class="sidebar" id="sidebar">
-<div class="sidegroup"><div class="sidehead">Asosiy</div>
-<button class="navbtn active" data-go="home"><span class="ico">⌂</span>Bosh sahifa</button>
-<button class="navbtn" data-go="catalog"><span class="ico">▦</span>E'lonlar va katalog</button>
-<button class="navbtn" data-go="jobs"><span class="ico">♙</span>Ish o'rinlari</button>
-<button class="navbtn" data-go="services"><span class="ico">⚙</span>Xizmatlar</button>
-<button class="navbtn" data-go="equipment"><span class="ico">▤</span>Uskunalar</button>
-<button class="navbtn" data-go="materials"><span class="ico">◆</span>Xomashyo</button>
-<button class="navbtn" data-go="investors"><span class="ico">◈</span>Investorlar</button>
+<div class="wrap">
+  <header>
+    <div><div class="logo">POYABZAL <span>B2B</span></div><div class="tag">SINCE 2026 · Oyoq kiyim sanoati uchun bitta platforma</div></div>
+    <button id="logoutBtn" class="btn secondary hidden">Chiqish</button>
+  </header>
+
+  <section class="hero">
+    <h1>Oyoq kiyim sanoati uchun <span>bitta platforma!</span></h1>
+    <p>Ishlab chiqaruvchi, ulgurji savdogar, do‘kon, ta’minotchi, usta va logistika xizmatlarini yagona maydonda bog‘laymiz.</p>
+    <div class="row" style="max-width:420px">
+      <button class="btn" onclick="document.querySelector('#authCard').scrollIntoView({behavior:'smooth'})">Boshlash</button>
+      <button class="btn secondary" onclick="loadListings()">E’lonlarni ko‘rish</button>
+    </div>
+  </section>
+
+  <div id="status" class="status">Supabase bilan ulanish tekshirilmoqda…</div>
+
+  <section class="grid" id="authArea">
+    <div class="card" id="authCard">
+      <h2>Ro‘yxatdan o‘tish</h2>
+      <form id="signupForm">
+        <label>Ism va familiya</label><input id="fullName" required placeholder="Ismingiz">
+        <label>Telefon raqam</label><input id="phone" placeholder="+998..." required>
+        <label>Email</label><input id="signupEmail" type="email" required placeholder="name@example.com">
+        <label>Parol (kamida 6 belgi)</label><input id="signupPassword" type="password" minlength="6" required>
+        <label>Faoliyat yo‘nalishlari (bir nechtasini tanlash mumkin)</label>
+        <div class="roles">
+          <label><input type="checkbox" name="role" value="Ishlab chiqaruvchi">Ishlab chiqaruvchi</label>
+          <label><input type="checkbox" name="role" value="Ulgurji savdogar">Ulgurji savdogar</label>
+          <label><input type="checkbox" name="role" value="Chakana do‘kon">Chakana do‘kon</label>
+          <label><input type="checkbox" name="role" value="Ta’minotchi">Ta’minotchi</label>
+          <label><input type="checkbox" name="role" value="Usta / ishchi">Usta / ishchi</label>
+          <label><input type="checkbox" name="role" value="Xizmat ko‘rsatuvchi">Xizmat ko‘rsatuvchi</label>
+          <label><input type="checkbox" name="role" value="Logistika">Logistika</label>
+          <label><input type="checkbox" name="role" value="Import / eksport">Import / eksport</label>
+        </div>
+        <button class="btn" type="submit">Ro‘yxatdan o‘tish</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Tizimga kirish</h2>
+      <form id="loginForm">
+        <label>Email</label><input id="loginEmail" type="email" required>
+        <label>Parol</label><input id="loginPassword" type="password" required>
+        <button class="btn" type="submit">Kirish</button>
+      </form>
+      <p class="small">Email tasdiqlash yoqilgan bo‘lsa, ro‘yxatdan o‘tgach emailingizga kelgan havolani bosing.</p>
+      <div id="profileBox" class="status hidden"></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Yangi e’lon joylash</h2>
+    <form id="listingForm">
+      <div class="row">
+        <div><label>E’lon nomi</label><input id="listingTitle" required placeholder="Masalan: Ayollar poyabzali"></div>
+        <div><label>Kategoriya</label><select id="listingCategory"><option>Sotuv</option><option>Xizmat</option><option>Ish</option><option>Uskuna</option><option>Xomashyo</option><option>Logistika</option></select></div>
+      </div>
+      <label>Tavsif</label><textarea id="listingDescription" placeholder="Mahsulot yoki xizmat haqida..."></textarea>
+      <div class="row">
+        <div><label>Narxi (so‘m)</label><input id="listingPrice" type="number" min="0" placeholder="250000"></div>
+        <div><label>Shahar</label><input id="listingCity" placeholder="Marg‘ilon"></div>
+      </div>
+      <button class="btn" type="submit">E’lonni joylash</button>
+    </form>
+    <p class="small">E’lon joylash uchun avval tizimga kirish kerak.</p>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <div class="row" style="align-items:center"><h2 style="flex:1">So‘nggi e’lonlar</h2><button class="btn secondary" onclick="loadListings()">Yangilash</button></div>
+    <div id="listings"><p class="muted">E’lonlar yuklanmoqda…</p></div>
+  </section>
+  <footer>POYABZAL B2B · Dastlabki sinov versiyasi</footer>
 </div>
-<div class="sidegroup"><div class="sidehead">Savdo va hamkorlik</div>
-<button class="navbtn" data-go="retail"><span class="ico">🛍</span>POYABZAL SHOP</button>
-<button class="navbtn" data-go="wholesale"><span class="ico">▣</span>Ulgurji savdo</button>
-<button class="navbtn" data-go="live"><span class="ico">◉</span>POYABZAL LIVE</button>
-<button class="navbtn" data-go="messenger"><span class="ico">✉</span>Messenger</button>
-<button class="navbtn" data-go="logistics"><span class="ico">🚚</span>Logistika</button>
-<button class="navbtn" data-go="export"><span class="ico">🌍</span>Eksport / Import</button>
-</div>
-<div class="sidegroup"><div class="sidehead">Ish va boshqaruv</div>
-<button class="navbtn" data-go="manufacturer"><span class="ico">🏭</span>Ishlab chiqaruvchi</button>
-<button class="navbtn" data-go="worker"><span class="ico">🧵</span>Ishchi kabineti</button>
-<button class="navbtn" data-go="supplier"><span class="ico">📦</span>Ta'minotchi kabineti</button>
-<button class="navbtn" data-go="serviceCab"><span class="ico">🛠</span>Xizmat kabineti</button>
-<button class="navbtn" data-go="attendance"><span class="ico">◷</span>Ish vaqti nazorati</button>
-<button class="navbtn" data-go="cctv"><span class="ico">▣</span>Video nazorat</button>
-</div>
-<div class="sidegroup"><div class="sidehead">Platforma</div>
-<button class="navbtn" data-go="ai"><span class="ico">✦</span>POYABZAL AI</button>
-<button class="navbtn" data-go="academy"><span class="ico">▻</span>Akademiya</button>
-<button class="navbtn" data-go="ratings"><span class="ico">★</span>Reyting va tanlov</button>
-<button class="navbtn" data-go="feedback"><span class="ico">☷</span>Fikr va shikoyatlar</button>
-<button class="navbtn" data-go="subscription"><span class="ico">♛</span>Obuna va to'lov</button>
-<button class="navbtn" data-go="admin"><span class="ico">⚑</span>Admin paneli</button>
-<button class="navbtn" data-go="security"><span class="ico">🛡</span>Xavfsizlik</button>
-<button class="navbtn" data-go="profile"><span class="ico">●</span>Mening profilim</button>
-</div>
-</aside>
-<main class="main">
-<section class="screen active" id="screen-home">
-<div class="hero"><div class="eyebrow">SINCE 2026 · O'ZBEKISTON VA XALQARO BOZOR</div><h1>Oyoq kiyim sanoati uchun <span class="green">bitta platforma!</span></h1><p>Ishlab chiqaruvchi, sotuvchi, xaridor, ishchi, ta'minotchi va xizmat ko'rsatuvchilarni yagona ekotizimda birlashtiramiz.</p><div class="heroactions"><button class="btn primary" data-go="catalog">Katalogni ko'rish →</button><button class="btn" data-go="profile">Ro'yxatdan o'tish</button></div></div>
-<div class="section grid">
-<div class="card"><div class="stat">50K+</div><div class="statlabel">Foydalanuvchilar maqsadi</div></div><div class="card"><div class="stat">5K+</div><div class="statlabel">Korxonalar maqsadi</div></div><div class="card"><div class="stat">10K+</div><div class="statlabel">Hamkorlar maqsadi</div></div><div class="card"><div class="stat">0%</div><div class="statlabel">Savdo komissiyasi</div></div></div>
-<div class="section"><div class="sectionhead"><div><h2>Asosiy yo'nalishlar</h2><p>Kerakli bo'limni tanlang</p></div></div><div class="grid" id="homeTiles"></div></div>
-<div class="section"><div class="sectionhead"><div><h2>Mashhur e'lonlar</h2><p>Namuna mahsulotlar — real sotuv taklifi emas</p></div><button class="btn" data-go="catalog">Barchasi</button></div><div class="grid" id="featured"></div></div>
-<div class="section banner"><div><strong>Hamkorlik uchun biz bilan!</strong><div class="small">O'zbekiston, Turkiya, Xitoy va boshqa bozorlardagi hamkorlar.</div></div><button class="btn primary" data-go="feedback">Bog'lanish</button></div>
-</section>
 
-<section class="screen" id="screen-catalog"><h1 class="screen-title">E'lonlar va katalog</h1><p class="screen-desc">Mahsulot, xizmat, ish va uskunalarni qidiring.</p><div class="toolbar"><input class="field" id="searchCatalog" placeholder="Model, mahsulot yoki kalit so'z..."><select class="field" id="catalogType"><option value="all">Barcha yo'nalishlar</option><option>Poyabzal</option><option>Xizmat</option><option>Ish</option><option>Uskuna</option><option>Xomashyo</option></select><select class="field" id="catalogSort"><option value="default">Saralash</option><option value="low">Narx: arzondan</option><option value="high">Narx: qimmatdan</option></select><button class="btn primary" data-action="newListing">+ E'lon joylash</button></div><div class="grid" id="catalogGrid"></div><p id="emptyCatalog" class="notice hidden">Mos e'lon topilmadi. Qidiruv yoki filtrni o'zgartiring.</p></section>
+<script type="module">
+  import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
-<section class="screen" id="screen-jobs"><h1 class="screen-title">Ish o'rinlari</h1><p class="screen-desc">Ish beruvchilar vakansiya joylaydi, mutaxassislar ariza yuboradi.</p><div class="grid" id="jobsGrid"></div><div class="section"><button class="btn primary" data-action="newJob">+ Vakansiya joylash</button><button class="btn" data-action="workerAvailable">Ish qidiryapman</button></div><div class="notice section">Telefon va manzil kabi shaxsiy ma'lumotlar faqat rozilik bilan ko'rsatilishi kerak.</div></section>
-<section class="screen" id="screen-services"><h1 class="screen-title">Xizmatlar</h1><p class="screen-desc">Poyabzal ishlab chiqarish va ta'mirlash xizmatlari.</p><div class="grid" id="servicesGrid"></div><div class="section"><button class="btn primary" data-action="allServices">Barcha xizmatlar</button><button class="btn" data-action="newService">Xizmat joylash</button></div></section>
-<section class="screen" id="screen-equipment"><h1 class="screen-title">Uskunalar</h1><p class="screen-desc">Yangi va ishlatilgan ishlab chiqarish uskunalari.</p><div class="grid" id="equipmentGrid"></div><div class="section"><button class="btn primary" data-action="allEquipment">Barcha uskunalar</button><button class="btn" data-action="newEquipment">Uskuna joylash</button></div></section>
-<section class="screen" id="screen-materials"><h1 class="screen-title">Xomashyo va butlovchi qismlar</h1><p class="screen-desc">Charm, sun'iy charm, mato, taglik, poshna, yelim, ip, bo'yoq va ehtiyot qismlar.</p><div class="grid" id="materialsGrid"></div><div class="section"><button class="btn primary" data-action="newMaterial">Xomashyo taklifi joylash</button></div></section>
-<section class="screen" id="screen-investors"><h1 class="screen-title">Investorlar va hamkorlik</h1><p class="screen-desc">Ishlab chiqarish loyihalari va sanoat hamkorligi bo'yicha takliflar.</p><div class="grid3"><div class="card"><div class="tileicon">📈</div><h3>Investitsiya loyihasi</h3><p class="muted small">Loyiha tavsifi, mablag' ehtiyoji, quvvat, bozor va hamkorlik shartlari.</p></div><div class="card"><div class="tileicon">🤝</div><h3>Strategik hamkor</h3><p class="muted small">Texnologiya, ishlab chiqarish, savdo va xalqaro hamkorlik.</p></div><div class="card"><div class="tileicon">📊</div><h3>Bozor tahlili</h3><p class="muted small">Talab, mahsulot yo'nalishlari va hududlar kesimidagi ma'lumotlar.</p></div></div><div class="section"><button class="btn primary" data-action="investorRequest">Loyiha taklifini yuborish</button></div></section>
+  // Ochiq (anon/publishable) kalit. service_role kalitini hech qachon brauzerga qo‘ymang.
+  const SUPABASE_URL = 'https://iuzgckadqmeoyvdscrsq.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1emdja2FkcW1lb3l2ZHNjcnNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3MzQxNzksImV4cCI6MjExMjMxMDE3OX0.WAU-Z1dwYYPVoJGa9R2H3fEpSrLNOd7inUypFgF-bQE';
+  const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-<section class="screen" id="screen-profile"><h1 class="screen-title">Profil</h1><p class="screen-desc">Shaxsiy profil, rollar va xavfsizlik sozlamalari.</p><div class="panel"><div class="profilehead"><div class="avatar">👤</div><div><h2 style="margin:0">Mehmon foydalanuvchi</h2><span class="tag">Profil namunasi</span><div class="small muted">4.9 ★ — demo ko'rsatkich</div></div></div><hr style="border-color:#203b29;margin:18px 0"><div class="grid"><div><div class="stat">0</div><div class="statlabel">E'lonlarim</div></div><div><div class="stat">0</div><div class="statlabel">Ko'rishlar</div></div><div><div class="stat">0</div><div class="statlabel">Buyurtmalar</div></div><div><div class="stat">0</div><div class="statlabel">Baholar</div></div></div></div><div class="section panel"><h3>Ro'yxatdan o'tish / Kirish</h3><div class="formgrid"><div class="formrow"><label>Ism-familiya</label><input class="field" id="profileName" placeholder="Ismingiz"></div><div class="formrow"><label>Telefon raqam</label><input class="field" id="profilePhone" placeholder="+998 __ ___ __ __"></div><div class="formrow full"><label>Faoliyat rollari (bir nechtasini tanlash mumkin)</label><select class="field" id="profileRole" multiple size="5"><option>Ishlab chiqaruvchi</option><option>Ulgurji sotuvchi / xaridor</option><option>Chakana do'kon</option><option>Ta'minotchi</option><option>Xizmat ko'rsatuvchi</option><option>Ishchi / usta</option><option>Logistika</option><option>Eksport / Import</option></select><small class="muted">Ko'p rol tanlash uchun telefoningizda tanlovni bosib turing.</small></div></div><button class="btn primary" data-action="saveProfile">Demo profilni saqlash</button></div><div class="section grid"><button class="btn" data-go="catalog">Mening e'lonlarim</button><button class="btn" data-go="orders">Buyurtmalarim</button><button class="btn" data-go="favorites">Sevimlilar</button><button class="btn" data-go="security">Xavfsizlik</button></div></section>
+  const $ = id => document.getElementById(id);
+  function show(message, error=false){ $('status').textContent=message; $('status').classList.toggle('error',error); }
+  function getRoles(){ return [...document.querySelectorAll('input[name="role"]:checked')].map(x=>x.value); }
 
-<section class="screen" id="screen-manufacturer"><h1 class="screen-title">Ishlab chiqaruvchi kabineti</h1><p class="screen-desc">Korxona egasi va menejer uchun ishlab chiqarish boshqaruvi.</p><div class="grid"><div class="card"><div class="stat">0</div><div class="statlabel">Bugungi ishlab chiqarish</div></div><div class="card"><div class="stat">0</div><div class="statlabel">Faol buyurtmalar</div></div><div class="card"><div class="stat">0</div><div class="statlabel">Ishchilar</div></div><div class="card"><div class="stat">—</div><div class="statlabel">Foyda (hisob kiritilmagan)</div></div></div><div class="section grid"><div class="card"><h3>Model katalogi</h3><p class="muted small">Model kodi, foto/video, rang, o'lcham, mavsum, material va ishlab chiqarish bosqichlari. Model bir marta saqlanib, keyingi buyurtmalarda qayta tanlanadi.</p><button class="btn" data-action="addModel">Model qo'shish</button></div><div class="card"><h3>Buyurtmalar</h3><p class="muted small">Buyurtmani ko'rib chiqish, narx/miqdor/muddatni tasdiqlash va ish bosqichlariga ajratish.</p><button class="btn" data-action="newOrder">Buyurtma kiritish</button></div><div class="card"><h3>Ishchilar va vazifalar</h3><p class="muted small">Bevosita vazifa biriktirish yoki ruxsat berilgan ochiq vazifani ishchilar tanlashiga ruxsat berish.</p><button class="btn" data-go="worker">Ishchi kabineti</button></div><div class="card"><h3>Ombor va hisob-kitob</h3><p class="muted small">Xomashyo sarfi, tayyor/brak mahsulot, ish haqi, xarajat, tushum, qarzdorlik va hisobotlar.</p><button class="btn" data-action="accounting">Hisob-kitobni ochish</button></div></div><div class="section panel"><h3>Ishlab chiqarish bosqichlari</h3><div class="tablewrap"><table><thead><tr><th>Jarayon</th><th>Mas'ul</th><th>Miqdor</th><th>Holat</th></tr></thead><tbody><tr><td>Tikish</td><td>Biriktirilgan ishchi</td><td>—</td><td><span class="pill">Vazifa kutmoqda</span></td></tr><tr><td>Yelimlash / tortish</td><td>Biriktirilgan ishchi</td><td>—</td><td><span class="pill">Vazifa kutmoqda</span></td></tr><tr><td>Pardoz / qadoqlash</td><td>Biriktirilgan ishchi</td><td>—</td><td><span class="pill">Vazifa kutmoqda</span></td></tr></tbody></table></div></div></section>
+  async function refreshSession(){
+    const {data:{session}} = await supabase.auth.getSession();
+    $('logoutBtn').classList.toggle('hidden',!session);
+    $('profileBox').classList.toggle('hidden',!session);
+    $('authArea').classList.toggle('hidden',!!session);
+    if(session){
+      const {data:profile} = await supabase.from('profiles').select('*').eq('id',session.user.id).maybeSingle();
+      $('profileBox').textContent = profile ? `Kirdingiz: ${profile.full_name || session.user.email} · Yo‘nalishlar: ${(profile.roles||[]).join(', ')}` : `Kirdingiz: ${session.user.email}`;
+      show('Tizimga muvaffaqiyatli kirdingiz.');
+    } else show('Supabase bilan aloqa o‘rnatildi. Ro‘yxatdan o‘tishingiz yoki tizimga kirishingiz mumkin.');
+  }
 
-<section class="screen" id="screen-worker"><h1 class="screen-title">Ishchi / usta kabineti</h1><p class="screen-desc">Ishchi faqat o'z vazifalari, ish haqi va shaxsiy daftarini ko'radi.</p><div class="grid"><div class="card"><div class="stat">0</div><div class="statlabel">Menga biriktirilgan vazifalar</div></div><div class="card"><div class="stat">0</div><div class="statlabel">Bajarilgan juftliklar</div></div><div class="card"><div class="stat">0 so'm</div><div class="statlabel">Hisoblangan ish haqi</div></div><div class="card"><div class="stat">—</div><div class="statlabel">Reyting</div></div></div><div class="section grid3"><div class="card"><h3>Biriktirilgan vazifa</h3><p class="small muted">Rahbar yoki menejer sizga vazifa beradi.</p></div><div class="card"><h3>Ochiq vazifalar</h3><p class="small muted">Faqat rahbar ruxsat bergan ishlarni o'zingiz tanlaysiz. Bir vazifani faqat bitta ishchi olishi mumkin — serverda atomar himoya zarur.</p><button class="btn" data-action="claimTask">Ochiq vazifalarni ko'rish</button></div><div class="card"><h3>Shaxsiy daftar</h3><p class="small muted">Ish kunlari, bajarilgan ish, dona narxi va hisoblangan haq.</p><button class="btn" data-action="workerLedger">Daftarni ochish</button></div></div><div class="section panel"><h3>Vazifa topshirish</h3><div class="formgrid"><div class="formrow"><label>Vazifa / model</label><input class="field" placeholder="Masalan: Ayollar tuflisi tikish"></div><div class="formrow"><label>Bajarilgan miqdor</label><input class="field" type="number" placeholder="Juft soni"></div><div class="formrow"><label>Foto dalil</label><input class="field" type="file" accept="image/*" capture="environment"></div><div class="formrow"><label>Holat</label><select class="field"><option>Bajarildi — tekshiruvga yuborish</option><option>Jarayonda</option></select></div></div><button class="btn primary" data-action="submitWork">Natijani yuborish</button></div></section>
+  $('signupForm').addEventListener('submit', async e=>{
+    e.preventDefault();
+    const roles=getRoles();
+    if(!roles.length){show('Kamida bitta faoliyat yo‘nalishini tanlang.',true);return;}
+    show('Ro‘yxatdan o‘tkazilmoqda…');
+    const {data,error}=await supabase.auth.signUp({
+      email:$('signupEmail').value.trim(),
+      password:$('signupPassword').value,
+      options:{data:{full_name:$('fullName').value.trim(),phone:$('phone').value.trim(),roles}}
+    });
+    if(error){show(error.message,true);return;}
+    show(data.session ? 'Ro‘yxatdan o‘tdingiz. Endi tizimga kirdingiz.' : 'Ro‘yxatdan o‘tish so‘rovi qabul qilindi. Emailingizni tekshirib, tasdiqlash havolasini bosing.');
+    await refreshSession();
+  });
 
-<section class="screen" id="screen-supplier"><h1 class="screen-title">Ta'minotchi kabineti</h1><p class="screen-desc">Do'kon egasi, menejer va sotuvchi vakolatlari bilan.</p><div class="grid"><div class="card"><h3>Mahsulot katalogi</h3><p class="muted small">Mahsulot rasmi/video, sifat, birlik, narx, ulgurji narx, minimal buyurtma va qoldiq.</p><button class="btn" data-action="newMaterial">Mahsulot qo'shish</button></div><div class="card"><h3>Xodimlar</h3><p class="muted small">Xodimga vazifa, mijoz va buyurtma ko'rish huquqi beriladi.</p></div><div class="card"><h3>Chegirma limiti</h3><p class="muted small">Rahbar asosiy narx va maksimal chegirmani belgilaydi; barcha o'zgarishlar tarixda qoladi.</p></div><div class="card"><h3>Ombor va savdo</h3><p class="muted small">Kirim-chiqim, qoldiq, xarajat, tushum, foyda va qarzdorlik.</p></div></div></section>
+  $('loginForm').addEventListener('submit',async e=>{
+    e.preventDefault(); show('Kirilmoqda…');
+    const {error}=await supabase.auth.signInWithPassword({email:$('loginEmail').value.trim(),password:$('loginPassword').value});
+    if(error){show(error.message,true);return;}
+    await refreshSession();
+  });
 
-<section class="screen" id="screen-serviceCab"><h1 class="screen-title">Xizmat ko'rsatuvchi kabineti</h1><p class="screen-desc">Buyurtma qabul qilish, ustaga biriktirish, sifat nazorati va hisob-kitob.</p><div class="grid"><div class="card"><h3>Xizmat buyurtmalari</h3><p class="muted small">Mijoz foto/video va izoh yuboradi; rahbar narxni tasdiqlaydi va ishchini biriktiradi.</p></div><div class="card"><h3>Usta vazifalari</h3><p class="muted small">Boshlash, tugatish, miqdor, muddat va bajarilgan ish haqini qayd etish.</p></div><div class="card"><h3>Sifat tasdig'i</h3><p class="muted small">Rahbar tekshiradi, mijoz qabul qiladi va baho beradi.</p></div><div class="card"><h3>Hisobot</h3><p class="muted small">Buyurtma, ish haqi, material, xarajat, tushum va foyda.</p></div></div></section>
+  $('logoutBtn').addEventListener('click',async()=>{
+    const {error}=await supabase.auth.signOut();
+    if(error){show(error.message,true);return;} await refreshSession();
+  });
 
-<section class="screen" id="screen-wholesale"><h1 class="screen-title">Ulgurji savdo kabineti</h1><p class="screen-desc">Katalog, ombor, sotuv, qaytarish va qarzdorlik hisobi.</p><div class="grid"><div class="card"><h3>Ombor</h3><p class="muted small">Model, o'lcham, rang va miqdor. Sotuvda qoldiq kamayadi.</p></div><div class="card"><h3>Sotuvlar</h3><p class="muted small">Ulgurji narx, chakana narx, chegirma va sotuv tarixi.</p></div><div class="card"><h3>Qarzdorlik</h3><p class="muted small">Mijoz, muddat, to'lov holati va eslatmalar.</p></div><div class="card"><h3>Hisobot</h3><p class="muted small">Tushum, foyda, qaytarish, xarajat va qolgan mahsulot.</p></div></div></section>
+  $('listingForm').addEventListener('submit',async e=>{
+    e.preventDefault();
+    const {data:{user}}=await supabase.auth.getUser();
+    if(!user){show('E’lon joylash uchun avval tizimga kiring.',true);return;}
+    const payload={user_id:user.id,title:$('listingTitle').value.trim(),category:$('listingCategory').value,
+      description:$('listingDescription').value.trim(),price:$('listingPrice').value?Number($('listingPrice').value):null,city:$('listingCity').value.trim()};
+    const {error}=await supabase.from('listings').insert(payload);
+    if(error){show(error.message,true);return;}
+    show('E’lon muvaffaqiyatli joylandi.'); $('listingForm').reset(); await loadListings();
+  });
 
-<section class="screen" id="screen-retail"><h1 class="screen-title">POYABZAL SHOP — dona savdo</h1><p class="screen-desc">Oddiy xaridor uchun bepul qidiruv, mahsulot tanlash va sotuvchi bilan bog'lanish.</p><div class="toolbar"><input class="field" placeholder="O'lcham, rang, model yoki narx bo'yicha qidirish"><select class="field"><option>Barcha kategoriyalar</option><option>Ayollar</option><option>Erkaklar</option><option>Bolalar</option><option>Maxsus poyabzal</option></select><select class="field"><option>Chakana narx</option><option>Hudud</option><option>Reyting</option></select></div><div class="grid" id="retailGrid"></div><div class="notice section">Chakana xaridorlar uchun ro'yxatdan o'tish, qidirish va sotuvchiga murojaat qilish bepul. Do'kon egasi uchun professional kabinet obuna asosida.</div></section>
-
-<section class="screen" id="screen-logistics"><h1 class="screen-title">Logistika kabineti</h1><p class="screen-desc">Transport egasi, dispetcher, haydovchi va yuk ortuvchi uchun.</p><div class="grid"><div class="card"><h3>Yuk buyurtmasi</h3><p class="small muted">Olib ketish/manzil, yuk turi, vazn/hajm, muddat, narx va mijoz.</p><button class="btn" data-action="newShipment">Yuk buyurtmasi</button></div><div class="card"><h3>Transport parki</h3><p class="small muted">Transport turi, raqam, sig'im, texnik holat va mavjudlik.</p></div><div class="card"><h3>Haydovchi kabineti</h3><p class="small muted">Biriktirilgan yuk, yo'nalish, mijoz kontakti, yuklash va topshirish tasdig'i.</p></div><div class="card"><h3>GPS kuzatuv</h3><p class="small muted">Faqat faol yetkazib berish paytida rozilik bilan lokatsiya yuborish; internet uzilsa oxirgi vaqt ko'rsatiladi.</p><button class="btn" data-action="shareLocation">Lokatsiyamni yubor</button></div></div></section>
-
-<section class="screen" id="screen-export"><h1 class="screen-title">Eksport / Import</h1><p class="screen-desc">Xalqaro xaridorlar, yetkazib beruvchilar va logistika hamkorlari bilan ishlash.</p><div class="grid3"><div class="card"><h3>Eksport katalogi</h3><p class="small muted">Mahsulot foto/video, o'lcham, narx, quvvat, mamlakat va hujjatlar.</p><button class="btn" data-action="exportListing">Eksport taklifi</button></div><div class="card"><h3>Import so'rovi</h3><p class="small muted">Charm, taglik, uskunalar, ehtiyot qismlar va tayyor poyabzal.</p><button class="btn" data-action="importRequest">Import so'rovi</button></div><div class="card"><h3>Hujjatlar va bojxona</h3><p class="small muted">Invoice, packing list, kelib chiqish sertifikati va yuk hujjatlari. Talablar mamlakatga qarab tekshiriladi.</p></div></div><div class="section notice">Tarjima va ko'p valyuta qo'llab-quvvatlashi rejalashtirilgan. Valyuta kursi hamda bojxona hisoblari tashqi ishonchli manbalar bilan ulanishni talab qiladi.</div></section>
-
-<section class="screen" id="screen-messenger"><h1 class="screen-title">POYABZAL MESSENGER</h1><p class="screen-desc">Shaxsiy va guruh suhbatlari, mahsulot kartasi, taklif va buyurtma tafsilotlari.</p><div class="panel"><div class="profilehead"><div class="tileicon">💬</div><div><b>Ichki xabarlar</b><div class="small muted">Namuna interfeys — haqiqiy chat uchun real vaqt backend kerak.</div></div></div><div id="chatMessages" style="padding:16px 0;display:grid;gap:10px"><div style="justify-self:start;background:#17271b;padding:12px;border-radius:14px;max-width:85%">Assalomu alaykum! Narxi qancha?</div><div style="justify-self:end;background:#245b2b;padding:12px;border-radius:14px;max-width:85%">Va alaykum assalom! Bu model 280 000 so'm.</div><div style="justify-self:start;background:#17271b;padding:12px;border-radius:14px;max-width:85%">Miqdori ko'p bo'lsa chegirma bormi?</div></div><div class="toolbar"><input class="field" id="chatInput" placeholder="Xabar yozing..."><button class="btn primary" data-action="sendChat">Yuborish</button></div><div class="toolbar"><input class="field" type="file" accept="image/*,video/*,.pdf,.xlsx,.doc,.docx" id="chatFile"><button class="btn" data-action="attachFile">Fayl biriktirish</button></div></div></section>
-
-<section class="screen" id="screen-live"><h1 class="screen-title">POYABZAL LIVE</h1><p class="screen-desc">Sotuvchi telefon orqali jonli efir o'tkazadi, tomoshabin savol beradi va mahsulotga buyurtma yuboradi.</p><div class="security"><div class="shield">◉</div><h2>Jonli savdo maydoni</h2><p class="muted">Hozircha dizayn namunasi. Video oqimi xizmatiga ulanmagan.</p><span class="tag">Keyingi bosqichda faollashtiriladi</span></div><div class="section grid3"><div class="card"><h3>Jonli efir</h3><p class="small muted">Telefon kamerasi va mikrofon ruxsati.</p></div><div class="card"><h3>Mahsulot kartasi</h3><p class="small muted">Efir ichida model, o'lcham, narx va buyurtma.</p></div><div class="card"><h3>Chegirma va statistika</h3><p class="small muted">Efirga xos takliflar, ko'rishlar va moderatsiya.</p></div></div></section>
-
-<section class="screen" id="screen-ai"><h1 class="screen-title">POYABZAL AI</h1><p class="screen-desc">Umumiy yordamchi va har bir kasb uchun alohida AI yordamchi.</p><div class="grid3"><div class="card"><h3>Rasm orqali qidiruv</h3><p class="small muted">Oyoq kiyim rasmini yuklang. O'xshash modellarni ishlab chiqaruvchi, ulgurji va chakana kanallarda alohida qidirish.</p><input class="field" type="file" accept="image/*" capture="environment"></div><div class="card"><h3>Kasbiy yordamchi</h3><p class="small muted">Tannarx, material sarfi, ishlab chiqarish, savdo, ombor, logistika va ish haqi bo'yicha yordam.</p></div><div class="card"><h3>Tarjima va hujjat</h3><p class="small muted">UZ / RU / EN / ZH / TR tarjima, taklif, buyurtma tavsifi va hisobot.</p></div></div><div class="section panel"><h3>AI bilan suhbat</h3><textarea class="field" placeholder="Savolingizni yozing..."></textarea><button class="btn primary" data-action="aiAsk">Savol yuborish</button><p class="small muted">AI API hali ulanmagan. API kaliti faqat serverdagi maxfiy sozlamada saqlanishi kerak; HTML ichiga yozilmaydi.</p></div></section>
-
-<section class="screen" id="screen-academy"><h1 class="screen-title">POYABZAL AKADEMIYA</h1><p class="screen-desc">Har bir rol uchun videodarslar, qo'llanmalar va platformadan foydalanish bo'yicha yordam.</p><div class="grid"><div class="card"><div class="tileicon">🏭</div><h3>Ishlab chiqarish</h3><p class="small muted">Model, tannarx, material, sifat va unumdorlik.</p></div><div class="card"><div class="tileicon">🛒</div><h3>Savdo</h3><p class="small muted">Katalog, buyurtma, ombor va mijoz bilan ishlash.</p></div><div class="card"><div class="tileicon">🧵</div><h3>Kasb va mahorat</h3><p class="small muted">Tikish, bichish, tortish, yelimlash va pardoz.</p></div><div class="card"><div class="tileicon">🌍</div><h3>Xalqaro savdo</h3><p class="small muted">Eksport, import, hujjatlar va logistika.</p></div></div></section>
-
-<section class="screen" id="screen-attendance"><h1 class="screen-title">Ish vaqti nazorati</h1><p class="screen-desc">Ishchi kelish va ketish vaqtini belgilaydi; rahbar vakolat doirasida hisobotni ko'radi.</p><div class="grid3"><div class="card"><h3>Kelish</h3><div class="stat" id="arrivalState">—</div><button class="btn primary" data-action="clockIn">ISHGA KELDIM</button></div><div class="card"><h3>Ketish</h3><div class="stat" id="departureState">—</div><button class="btn" data-action="clockOut">ISHDAN KETDIM</button></div><div class="card"><h3>Hisob</h3><div class="stat" id="hoursState">0 soat</div><p class="small muted">Mahalliy demo qaydi.</p></div></div><div class="section notice">GPS/geofence va selfi tekshiruvi faqat rozilik, aniq maqsad, server tekshiruvi va ma'lumotni saqlash siyosati bilan qo'shiladi.</div></section>
-
-<section class="screen" id="screen-cctv"><h1 class="screen-title">VIDEO NAZORAT</h1><p class="screen-desc">Korxona, ombor, savdo zali va ishlab chiqarish joyidagi mos kameralarni boshqarish.</p><div class="grid3"><div class="card"><h3>IP / Wi-Fi kamera</h3><p class="small muted">Moslik qurilma modeliga bog'liq.</p></div><div class="card"><h3>ONVIF / RTSP / DVR</h3><p class="small muted">Video gateway orqali xavfsiz ulanish talab qilinadi.</p></div><div class="card"><h3>Ruxsatlar va arxiv</h3><p class="small muted">Xodimlarga cheklangan kirish, audit va arxiv imkoniyati.</p></div></div><div class="section notice">Kamera paroli HTML yoki ochiq bazada saqlanmaydi. RTSP manzili brauzerga oshkor qilinmaydi. Shaxsiy hududlarda kamera o'rnatilmaydi.</div></section>
-
-<section class="screen" id="screen-ratings"><h1 class="screen-title">Reyting va sog'lom raqobat</h1><p class="screen-desc">Faqat tasdiqlangan bajarilgan buyurtma bo'yicha baho berish.</p><div class="grid"><div class="card"><div class="stat">★ 4.9</div><div class="statlabel">Namuna reyting</div></div><div class="card"><h3>Sifat</h3><p class="small muted">Mahsulot va xizmat sifati.</p></div><div class="card"><h3>Vaqtida bajarish</h3><p class="small muted">Muddatga rioya qilish.</p></div><div class="card"><h3>Ishonch</h3><p class="small muted">Tasdiqlangan profil, nizolar va shikoyatlar.</p></div></div><div class="section notice">Soxta baho, raqibni yomonlash va sun'iy chegirmaga qarshi moderatsiya, shikoyat va apellyatsiya jarayoni bo'lishi kerak. Pullik reklama alohida belgilanadi.</div></section>
-
-<section class="screen" id="screen-feedback"><h1 class="screen-title">Fikr, taklif va shikoyatlar</h1><p class="screen-desc">Muammo, g'oya, minnatdorchilik yoki shikoyat yuboring.</p><div class="panel"><div class="formgrid"><div class="formrow"><label>Murojaat turi</label><select class="field"><option>Taklif</option><option>Texnik muammo</option><option>Shikoyat</option><option>Rahmat</option></select></div><div class="formrow"><label>Mavzu</label><input class="field" placeholder="Murojaat mavzusi"></div><div class="formrow full"><label>Izoh</label><textarea class="field" placeholder="Batafsil yozing..."></textarea></div></div><button class="btn primary" data-action="sendFeedback">Yuborish</button></div><p class="small muted">Murojaatlar odatda shaxsiy ko'rinadi; ommaga chiqarish uchun rozilik olinadi.</p></section>
-
-<section class="screen" id="screen-subscription"><h1 class="screen-title">Obuna va POYABZAL PAY</h1><p class="screen-desc">Professional kabinetlar obuna asosida. Oddiy dona xaridor uchun bepul.</p><div class="grid"><div class="card"><span class="tag">Ishchi / usta</span><h2>15 000 so'm <small class="muted">/ oy</small></h2><p class="small muted">Narx — dastlabki taklif, admin o'zgartirishi mumkin.</p></div><div class="card"><span class="tag">Professional</span><h2>49 000 so'm <small class="muted">/ oy</small></h2><p class="small muted">Kasbiy kabinet va hisobotlar.</p></div><div class="card"><span class="tag">Business</span><h2>99 000 so'm <small class="muted">/ oy</small></h2><p class="small muted">Jamoa va biznes boshqaruvi.</p></div><div class="card"><span class="tag">Business Premium</span><h2>199 000 so'm <small class="muted">/ oy</small></h2><p class="small muted">Kengaytirilgan imkoniyatlar.</p></div></div><div class="section notice"><b>Kelishilgan obuna qoidalari:</b> professional foydalanuvchiga bir marta 30 kun bepul sinov; 7 kun va 1 kun oldin eslatma; avtomatik yechib olish faqat alohida rozilik bilan. Obuna tugasa ma'lumotlar saqlanadi, pullik funksiyalar cheklanadi. Savdo summasidan komissiya 0%. POYABZAL PAY obuna va ixtiyoriy xizmatlar uchun, savdo pulini ushlab turmaydi.</div><div class="section"><button class="btn primary" data-action="startTrial">30 kunlik sinov shartlarini ko'rish</button></div></section>
-
-<section class="screen" id="screen-admin"><h1 class="screen-title">Admin paneli</h1><p class="screen-desc">Faqat vakolatli administratorlar uchun. Quyidagi raqamlar demo ko'rsatkichlari.</p><div class="grid"><div class="card"><div class="stat">0</div><div class="statlabel">Foydalanuvchilar</div></div><div class="card"><div class="stat">0</div><div class="statlabel">Faol e'lonlar</div></div><div class="card"><div class="stat">0</div><div class="statlabel">Buyurtmalar</div></div><div class="card"><div class="stat">0 so'm</div><div class="statlabel">Tasdiqlangan obuna tushumi</div></div></div><div class="section grid3"><div class="card"><h3>Foydalanuvchi va rollar</h3><p class="small muted">Tekshirish, bloklash, ruxsat va shikoyatlarni ko'rib chiqish.</p></div><div class="card"><h3>Reklama va bannerlar</h3><p class="small muted">Auditoriya, muddat, banner, ko'rish va bosishlar. Reklama belgilanadi.</p><button class="btn" data-action="newAd">Reklama qo'shish</button></div><div class="card"><h3>Bozor tahlili</h3><p class="small muted">Talab, qidiruvlar, hudud, yo'nalish va savdo holatlari.</p></div><div class="card"><h3>Texnik xarajatlar</h3><p class="small muted">Hosting, baza, saqlash, domen, yangilanish va backup nazorati.</p></div><div class="card"><h3>Nizolar va moderatsiya</h3><p class="small muted">Shikoyatlar, soxta profil, soxta baho va apellyatsiya.</p></div><div class="card"><h3>Hisobotlar</h3><p class="small muted">Bugun, 7 kun, 30 kun, 3 oy va yil kesimida.</p></div></div></section>
-
-<section class="screen" id="screen-security"><div class="security"><div class="shield">🛡</div><h1>POYABZAL B2B</h1><h2>Foydalanuvchilar xavfsizligi biz uchun birinchi o'rinda!</h2><div class="checklist"><div class="check"><b>✓</b>Tasdiqlangan profillar</div><div class="check"><b>✓</b>Firibgarlikdan himoya</div><div class="check"><b>✓</b>Shikoyat qilish tizimi</div><div class="check"><b>✓</b>Maxfiy ma'lumotlar</div></div><h2 class="green"><i>Ishonch — bizning kuchimiz!</i></h2></div><div class="section grid"><div class="card"><div class="stat">50K+</div><div class="statlabel">Foydalanuvchilar — maqsad</div></div><div class="card"><div class="stat">5K+</div><div class="statlabel">Korxonalar — maqsad</div></div><div class="card"><div class="stat">10K+</div><div class="statlabel">Hamkorlar — maqsad</div></div><div class="card"><div class="stat">🇺🇿</div><div class="statlabel">Butun O'zbekiston bo'ylab</div></div></div></section>
-
-<section class="screen" id="screen-notifications"><h1 class="screen-title">Bildirishnomalar</h1><p class="screen-desc">Buyurtma, xabar, vazifa va obuna eslatm
+  window.loadListings=async()=>{
+    $('listings').innerHTML='<p class="muted">Yuklanmoqda…</p>';
+    const {data,error}=await supabase.from('listings').select('id,title,category,description,price,city,created_at').eq('status','active').order('created_at',{ascending:false}).limit(30);
+    if(error){$('listings').textContent=error.message;return;}
+    if(!data?.length){$('listings').innerHTML='<p class="muted">Hozircha e’lonlar yo‘q. Birinchi e’lonni joylang.</p>';return;}
+    $('listings').innerHTML=data.map(x=>`<article class="listing"><strong>${escapeHtml(x.title)}</strong><div class="small">${escapeHtml(x.category)} · ${escapeHtml(x.city||'Manzil ko‘rsatilmagan')}</div><p>${escapeHtml(x.description||'')}</p><b>${x.price==null?'Narx kelishiladi':Number(x.price).toLocaleString('uz-UZ')+' so‘m'}</b></article>`).join('');
+  };
+  function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  supabase.auth.onAuthStateChange(()=>refreshSession());
+  const {error:connectionError}=await supabase.from('listings').select('id').limit(1);
+  if(connectionError) show('Ulanish tekshiruvi: '+connectionError.message,true);
+  else show('Supabase bilan aloqa muvaffaqiyatli.');
+  await refreshSession(); await loadListings();
+</script>
+</body>
+</html>
