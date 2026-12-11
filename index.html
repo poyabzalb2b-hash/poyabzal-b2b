@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz" data-theme="light">
+<html lang="uz" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -193,6 +193,20 @@ button:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:600px){.module{padding:34px 0}.module-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 
 </style>
+
+<style>
+/* POYABZAL B2B V2 cabinet layer */
+#kabinetlar .module-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+#kabinetlar .module-card{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left;cursor:pointer;font:inherit;min-height:128px;transition:.18s}
+#kabinetlar .module-card:hover,#kabinetlar .module-card:focus-visible{border-color:var(--green);transform:translateY(-2px);box-shadow:0 8px 28px #00ff6620}
+#kabinetlar .module-card h3{font-size:1.02rem;margin-bottom:8px;color:var(--green)}
+#kabinetlar .module-card p{font-size:.88rem;color:var(--muted)}
+#kabinetlar .data-row{background:#091510;border:1px solid var(--line);padding:12px;border-radius:12px;margin:8px 0}
+#kabinetlar .data-row small{display:block;color:var(--muted);margin-top:4px}
+#kabinetlar .notice{padding:12px 14px;border:1px solid #98752a;border-radius:12px;color:#f5d98a;background:#3a2d0d55;font-size:.88rem}
+@media(max-width:700px){#kabinetlar .split{grid-template-columns:1fr}#kabinetlar .module-card{min-height:0}}
+</style>
+
 </head>
 <body>
 <header><div class="wrap bar">
@@ -316,6 +330,54 @@ button:disabled{opacity:.55;cursor:not-allowed}
 
 <section class="module" id="xavfsizlik"><div class="wrap"><h2>Ishonch, xavfsizlik va savdo nazorati</h2><div class="module-grid"><div class="module-card"><h3>✓ Tekshirilgan profil</h3><p>Korxona hujjatlari va aloqa ma’lumotlari admin tekshiruvidan keyin tasdiqlanadi.</p></div><div class="module-card"><h3>Buyurtma shartlari</h3><p>Miqdor, narx, muddat, sifat va yetkazish shartlarini yozma tasdiqlash.</p></div><div class="module-card"><h3>To‘lov va yetkazish holati</h3><p>Tashqi to‘lovni qayd etish va yetkazish bosqichlarini kuzatish. Platforma pul qabul qilmaydi.</p></div><div class="module-card"><h3>Nizo va shikoyatlar</h3><p>Shikoyat yuborish, dalillarni ilova qilish va ko‘rib chiqish holatini kuzatish.</p></div><div class="module-card"><h3>Elektron hujjatlar</h3><p>Buyurtma kelishuvi, hisob-faktura va shartnoma fayllarini ruxsat bilan saqlash.</p></div><div class="module-card"><h3>QR kuzatuv</h3><p>Buyurtma yoki mahsulot identifikatori orqali model, ishlab chiqaruvchi va holatni ko‘rish.</p></div></div></div></section>
 
+
+<section class="dark" id="kabinetlar" style="border-top:1px solid var(--line)">
+ <div class="wrap">
+  <span class="tag">POYABZAL B2B · BOSHQARUV MARKAZI</span>
+  <h2>Kasbiy kabinetlar</h2>
+  <p class="sub" style="color:var(--muted)">Har bir yo‘nalish uchun alohida ish maydoni. Kabinetni tanlang — tegishli boshqaruv oynasi ochiladi.</p>
+  <div class="module-grid" id="pbCabinetGrid">
+   <button class="module-card pb-cab" data-cab="factory"><h3>🏭 Ishlab chiqaruvchi / sex</h3><p>Ishchilar, buyurtmalar, model katalogi, xomashyo, ombor, tannarx va foyda.</p></button>
+   <button class="module-card pb-cab" data-cab="wholesale"><h3>📦 Ulgurji savdo</h3><p>Mahsulotlar, ombor, sotuv, qaytarish, qarzdorlik va foyda hisoboti.</p></button>
+   <button class="module-card pb-cab" data-cab="retail"><h3>🛍 Dona savdo do‘koni</h3><p>O‘lcham/rang qoldig‘i, chakana narx, mijozlar, buyurtma va yetkazish.</p></button>
+   <button class="module-card pb-cab" data-cab="supplier"><h3>🧵 Ta’minotchi</h3><p>Charm, taglik, furnitura, uskuna, narxlar, chegirma chegarasi va ombor.</p></button>
+   <button class="module-card pb-cab" data-cab="service"><h3>✂️ Xizmat ko‘rsatuvchi</h3><p>Bichish, tikish, lazer, tortish, yelimlash, pardoz va ta’mirlash buyurtmalari.</p></button>
+   <button class="module-card pb-cab" data-cab="logistics"><h3>🚚 Logistika</h3><p>Transport, haydovchi, yuklar, yo‘nalish, yetkazish tasdig‘i va xarajatlar.</p></button>
+   <button class="module-card pb-cab" data-cab="worker"><h3>👷 Usta / ishchi</h3><p>Shaxsiy vazifalar, ochiq ishlar, ish vaqti, bajargan ish va shaxsiy daromad.</p></button>
+   <button class="module-card pb-cab" data-cab="export"><h3>🌍 Eksport / import</h3><p>Xalqaro katalog, takliflar, hujjatlar, yuk va mamlakatlar bo‘yicha bozor.</p></button>
+   <button class="module-card pb-cab" data-cab="admin"><h3>🛡 Platforma administratori</h3><p>Foydalanuvchilar, tekshiruv, shikoyatlar, statistika va texnik xarajatlar.</p></button>
+  </div>
+  <div class="box" id="pbCabinetPanel" style="margin-top:22px;display:none">
+   <div class="row" style="justify-content:space-between;align-items:center"><h2 id="pbCabTitle">Kabinet</h2><button class="btn line sm" id="pbCabClose" type="button">Yopish</button></div>
+   <p id="pbCabDesc" class="meta"></p>
+   <div class="module-grid" id="pbCabFeatures" style="margin-top:16px"></div>
+   <div id="pbWorkerTools" style="display:none;margin-top:20px">
+    <h3>Vazifalar boshqaruvi — demo</h3>
+    <p class="note">Hozircha ma’lumotlar ushbu qurilmada namuna sifatida ishlaydi. Haqiqiy bir-vaqtning o‘zida vazifa band qilish uchun Supabase bazasi va server tekshiruvi ulanadi.</p>
+    <div class="split" style="margin-top:14px">
+     <div><h3>Rahbar vazifa biriktiradi</h3><form id="pbAssignForm">
+      <label>Ishchi ismi<input name="worker" required placeholder="Masalan: Ali"></label>
+      <label>Model / ish turi<input name="task" required placeholder="Masalan: 2401 model tikish"></label>
+      <div class="two"><label>Miqdor<input name="qty" type="number" min="1" required></label><label>Bir juft uchun haq (so‘m)<input name="rate" type="number" min="0" required></label></div>
+      <label>Muddat<input name="deadline" type="date"></label><button class="btn fill" type="submit">Ishchiga biriktirish</button>
+     </form></div>
+     <div><h3>Ochiq vazifa qo‘shish</h3><form id="pbOpenForm">
+      <label>Vazifa nomi<input name="task" required></label>
+      <div class="two"><label>Miqdor<input name="qty" type="number" min="1" required></label><label>Bir juft uchun haq<input name="rate" type="number" min="0" required></label></div>
+      <label>Muddat<input name="deadline" type="date"></label><button class="btn line" type="submit">Ochiq vazifa e’lon qilish</button>
+     </form></div>
+    </div>
+    <h3 style="margin-top:20px">Vazifalar ro‘yxati</h3><div id="pbTaskList" class="data-list"></div>
+   </div>
+   <div id="pbAttendanceTools" style="display:none;margin-top:20px">
+    <h3>Ish vaqti qaydi — demo</h3><p class="note">GPS/selfie tekshiruvi hozir ulanmagan. Bu tugmalar faqat ushbu qurilmada vaqtni qayd qiladi.</p>
+    <div class="row"><button class="btn fill" id="pbClockIn" type="button">ISHGA KELDIM</button><button class="btn line" id="pbClockOut" type="button">ISHDAN KETDIM</button></div><p id="pbClockStatus" class="note" aria-live="polite"></p>
+   </div>
+   <div class="notice" style="margin-top:18px">Muhim: bu bosqich — ishlaydigan interfeys prototipi. Login, ruxsatlar, umumiy ma’lumotlar, xavfsiz fayl saqlash, kamera oqimi, GPS va to‘lovlar hali Supabase/backend xizmatlariga ulanmagan.</div>
+  </div>
+ </div>
+</section>
+
 </main>
 <footer><div class="wrap foot"><strong><img class="logo" alt="" width="30" height="30"> POYABZAL <span style="color:var(--green)">B2B</span></strong><span><a href="#top" data-i="fUp"></a> · <span data-i="fTe"></span> · <span data-i="fPr"></span></span><span>© 2026 POYABZAL B2B</span></div></footer>
 
@@ -378,7 +440,7 @@ var S={l:0,th:"light",sz:0,cu:"UZS",cur:"all",reg:-1,term:"",favs:[],mine:[]};
 function ld(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var nl=(navigator.language||"uz").slice(0,2);
-S.l=ld("pb_l",nl==="ru"?2:nl==="en"?1:0);S.th=ld("pb_th","light");S.sz=ld("pb_sz",0);S.cu=ld("pb_cu","UZS");S.favs=ld("pb_fav",[]);S.mine=ld("pb_mine",[]);
+S.l=ld("pb_l",nl==="ru"?2:nl==="en"?1:0);S.th=ld("pb_th","dark");S.sz=ld("pb_sz",0);S.cu=ld("pb_cu","UZS");S.favs=ld("pb_fav",[]);S.mine=ld("pb_mine",[]);
 if(![0,1,2].includes(S.l))S.l=0;
 if(!["light","dark"].includes(S.th))S.th="light";
 if(!["UZS","USD","EUR","RUB"].includes(S.cu))S.cu="UZS";
@@ -498,5 +560,24 @@ var pform=$('profileForm');if(pform)pform.addEventListener('submit',function(e){
 refreshNew();
 
 </script>
+
+<script>
+(function(){
+ const $=id=>document.getElementById(id);
+ const names={factory:['Ishlab chiqaruvchi / sex','Buyurtmalarni qabul qilish, doimiy model katalogi, ishchilar, materiallar, ombor, ishlab chiqarish va moliyaviy hisobot.',['Model katalogi va foto/video','Buyurtma va ishlab chiqarish bosqichlari','Rahbar vazifa biriktirishi','Ochiq vazifalarni ruxsat bilan ishchi tanlashi','Material va tayyor mahsulot ombori','Tannarx, ish haqi, daromad va qarzdorlik','Video nazorat va ish vaqti nazorati']],wholesale:['Ulgurji savdo','Ulgurji mahsulot katalogi, sotuvlar va ombor hisobi.',['Mahsulot va narxlar','Sotuv va qaytarish','Ombor qoldig‘i','Mijozlar va qarzdorlik','Hisobot va reyting']],retail:['Dona savdo do‘koni','Chakana savdo, o‘lcham/rang bo‘yicha qoldiq va mijozlar.',['POYABZAL SHOP katalogi','O‘lcham va rang kesimida ombor','Savatcha va buyurtmalar','Yetkazish va qaytarish','Mijozlar, chegirma va hisobot']],supplier:['Ta’minotchi','Xomashyo, furnitura va uskunalar savdosi.',['Mahsulot katalogi foto/video bilan','Ombor kirim-chiqimi','Asosiy narx va chegirma limiti','Buyurtmalar va mijozlar','Rahbar va ishchi huquqlari','Daromad va qarzdorlik']],service:['Xizmat ko‘rsatuvchi','Poyabzal ishlab chiqarish xizmatlari va buyurtmalar.',['Xizmatlar va narxlar','Mijoz so‘rovi foto/video bilan','Buyurtmani ishchiga biriktirish','Bajarilgan ishni tasdiqlash','Ish haqi, sifat va reyting']],logistics:['Logistika','Yuk buyurtmalari, haydovchilar va transport boshqaruvi.',['Transport vositalari va haydovchilar','Yuk buyurtmasi va yo‘nalish','Yetkazish holati va tasdiqlovchi foto','GPS — faqat faol yetkazish vaqtida','Yoqilg‘i, xarajat va foyda']],worker:['Usta / ishchi','Shaxsiy vazifalar, ochiq ishlar va ish haqi daftarchasi.',['Rahbar biriktirgan vazifalar','Ruxsat etilgan ochiq vazifani tanlash','Model rasmi va ish talablari','Bajarilgan ishni rasm bilan topshirish','Shaxsiy ish haqi va tarix','Ishga keldim / ishdan ketdim']],export:['Eksport / import','Xalqaro xaridorlar, yetkazib beruvchilar va savdo hujjatlari.',['Eksport va import katalogi','Xalqaro so‘rov va narx taklifi','Invoice va packing list fayllari','Tarjima va mamlakat talablari','Logistika va yuk holati']],admin:['Platforma administratori','Platforma nazorati va tahlil.',['Foydalanuvchilar va tasdiqlash','Shikoyat va nizolar','Yo‘nalishlar bo‘yicha statistika','Obuna va texnik xarajatlar','Reklama va tizim sozlamalari']]};
+ const panel=$('pbCabinetPanel'), feature=$('pbCabFeatures'); let active='';
+ function openCab(k){active=k;const d=names[k];if(!d)return; $('pbCabTitle').textContent=d[0];$('pbCabDesc').textContent=d[1];feature.innerHTML=d[2].map(t=>'<div class="module-card"><h3>✓ '+t+'</h3><p>Modul arxitekturasi va backend ulanishi talab qilinadi.</p></div>').join('');panel.style.display='block';$('pbWorkerTools').style.display=k==='factory'||k==='worker'?'block':'none';$('pbAttendanceTools').style.display=['factory','wholesale','retail','supplier','service','worker'].includes(k)?'block':'none';panel.scrollIntoView({behavior:'smooth',block:'start'});drawTasks();}
+ document.querySelectorAll('.pb-cab').forEach(b=>b.addEventListener('click',()=>openCab(b.dataset.cab)));
+ $('pbCabClose').addEventListener('click',()=>panel.style.display='none');
+ let tasks=[];try{tasks=JSON.parse(localStorage.getItem('pb_v2_tasks')||'[]')}catch(e){}
+ function saveTasks(){try{localStorage.setItem('pb_v2_tasks',JSON.stringify(tasks))}catch(e){}}
+ function drawTasks(){const el=$('pbTaskList');if(!el)return;if(!tasks.length){el.innerHTML='<p class="note">Hozircha vazifa yo‘q. Yuqoridagi shakllardan vazifa qo‘shing.</p>';return}el.innerHTML=tasks.map((t,i)=>'<div class="data-row"><strong>'+safe(t.task)+'</strong><small>'+safe(t.kind)+' · '+(t.worker?safe(t.worker)+' · ':'')+safe(t.qty)+' juft · '+safe(t.rate)+' so‘m/juft · '+safe(t.deadline||'Muddat belgilanmagan')+'</small><p>'+safe(t.status)+'</p>'+(t.kind==='Ochiq vazifa'&&t.status==='Ochiq' ? '<button class="btn line sm" data-claim="'+i+'" type="button">Vazifani tanlab olish</button>':'' )+'</div>').join('');el.querySelectorAll('[data-claim]').forEach(b=>b.addEventListener('click',()=>{let t=tasks[+b.dataset.claim];if(!t||t.status!=='Ochiq')return;let who=prompt('Ismingizni kiriting:');if(!who)return;t.worker=who;t.status='Ishchi tanladi — rahbar tasdig‘i kutilmoqda';saveTasks();drawTasks()}));}
+ function safe(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ $('pbAssignForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);tasks.unshift({kind:'Rahbar biriktirgan',worker:d.get('worker'),task:d.get('task'),qty:d.get('qty'),rate:d.get('rate'),deadline:d.get('deadline'),status:'Ishchiga biriktirildi'});saveTasks();drawTasks();e.currentTarget.reset()});
+ $('pbOpenForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);tasks.unshift({kind:'Ochiq vazifa',task:d.get('task'),qty:d.get('qty'),rate:d.get('rate'),deadline:d.get('deadline'),status:'Ochiq'});saveTasks();drawTasks();e.currentTarget.reset()});
+ let clockIn='';$('pbClockIn').addEventListener('click',()=>{clockIn=new Date().toLocaleString();$('pbClockStatus').textContent='Ish boshlanishi qayd qilindi: '+clockIn});$('pbClockOut').addEventListener('click',()=>{$('pbClockStatus').textContent=clockIn?'Ish tugashi qayd qilindi: '+new Date().toLocaleString()+' · Boshlanish: '+clockIn:'Avval “ISHGA KELDIM” tugmasini bosing.'});
+})();
+</script>
+
 </body>
 </html>
