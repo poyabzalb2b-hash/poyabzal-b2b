@@ -1,27 +1,33 @@
 <!DOCTYPE html>
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050806"><title>POYABZAL B2B</title>
 <style>
-:root{--bk:#050806;--bk2:#0d1a10;--gr:#39ff14;--ln:#d5e3d7;--bg:#f2f6f2;--tx:#0d1a10;--mu:#5d705f}
+:root{--bk:#050806;--gr:#39ff14;--ln:#dde8de;--bg:#fff;--tx:#0d1a10;--mu:#5d705f}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding-bottom:78px}
 button,input,select,textarea{font:inherit}button{cursor:pointer}.hide{display:none!important}.mu{color:var(--mu)}.sm{font-size:12px}
-header{background:var(--bk);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #1d3a24}
+header{background:var(--bk);color:#fff;position:sticky;top:0;z-index:20;border-bottom:2px solid #1f7a2e}
 .top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;max-width:1200px;margin:auto}
-.brand{display:flex;align-items:center;gap:9px;font-weight:900;font-size:18px;cursor:pointer}.brand img{width:42px;height:42px;border-radius:10px}.brand b{color:var(--gr)}
+.brand{display:flex;align-items:center;gap:9px;font-weight:900;font-size:18px;cursor:pointer}.mk{width:42px;height:42px;border-radius:12px;background:#0d2a14;border:1px solid var(--gr);display:grid;place-items:center;font-size:22px;overflow:hidden}.mk img{width:100%;height:100%;object-fit:cover}.brand b{color:var(--gr)}
 .acts{display:flex;gap:6px;align-items:center}.acts select{background:#0d1a10;color:#fff;border:1px solid #2a5a33;border-radius:10px;padding:8px}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--bk);border-top:1px solid #1d3a24;padding:6px 2px calc(6px + env(safe-area-inset-bottom))}
-nav button{flex:1;border:0;background:none;color:#a9bcab;font-size:11px;display:grid;gap:1px;justify-items:center}nav button span{font-size:19px}nav button.on{color:var(--gr)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid var(--ln);padding:6px 2px calc(6px + env(safe-area-inset-bottom));z-index:25}
+nav button{flex:1;border:0;background:none;color:#7b8c7d;font-size:11px;display:grid;gap:1px;justify-items:center}nav button span{font-size:20px}nav button.on{color:#14a000;font-weight:800}.dk{display:none!important}
+#fab{position:fixed;right:14px;bottom:86px;width:54px;height:54px;border-radius:50%;border:0;background:var(--gr);color:#041006;font-size:30px;box-shadow:0 4px 14px #0004;z-index:26}
 .btn{border:1px solid var(--ln);background:#fff;color:var(--tx);padding:10px 14px;border-radius:12px;font-weight:700}.btn.g{background:var(--gr);border-color:var(--gr);color:#041006}.btn.r{color:#b3261e;border-color:#e6b9b5}.btn:disabled{opacity:.55}
 main{max-width:1200px;margin:auto;padding:14px}
-.hero{background:linear-gradient(120deg,#0d2a14,#050806 65%);color:#fff;border-radius:20px;padding:24px 18px;border:1px solid #1d5a2a}.hero h1{margin:0 0 8px;font-size:clamp(24px,5vw,40px);line-height:1.1}.hero h1 em{color:var(--gr);font-style:normal}.hero p{margin:0 0 14px;color:#c2d5c5;max-width:560px}
-.cnt{display:inline-block;margin-top:12px;font-size:13px;color:var(--gr)}
-h2{font-size:20px;margin:20px 0 10px}
+.sbar{display:flex;gap:8px;align-items:center;background:#f1f5f1;border:1px solid var(--ln);border-radius:16px;padding:6px 6px 6px 12px;margin-bottom:12px}.sbar input{flex:1;border:0;background:none;outline:0;min-width:0;padding:6px 0}
+.banner{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(120deg,#0d3a18,#050806 70%);color:#fff;border-radius:20px;padding:18px;border:1px solid #1f7a2e}.banner h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px);line-height:1.15}.banner p{margin:0 0 12px;color:#c2d5c5}.banner .big{font-size:64px}.cnt{margin-left:8px;font-size:13px;color:var(--gr)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}@media(min-width:700px){.tiles{grid-template-columns:repeat(6,1fr)}}
+.tile{background:#fff;border:1px solid var(--ln);border-radius:16px;padding:12px 4px;display:grid;gap:4px;justify-items:center;text-align:center;font-size:12px;font-weight:700;color:var(--tx)}.tile span{font-size:30px}
+.sec{display:flex;justify-content:space-between;align-items:center}.lnk{color:#14a000;font-weight:800;cursor:pointer}
+h2{font-size:20px;margin:18px 0 10px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
-.card{background:#fff;border:1px solid var(--ln);border-radius:16px;overflow:hidden;cursor:pointer}.card .pic{height:118px;background:#e3ede4;display:grid;place-items:center;font-size:40px}.card .pic img{width:100%;height:100%;object-fit:cover}.card .bd{padding:10px}.card h3{margin:0 0 3px;font-size:14px}.pr{color:#168a05;font-weight:800}
+.card{background:#fff;border:1px solid var(--ln);border-radius:16px;overflow:hidden;cursor:pointer}.card .pic{height:130px;background:#eef3ee;display:grid;place-items:center;font-size:40px}.card .pic img{width:100%;height:100%;object-fit:cover}.card .bd{padding:10px}.card h3{margin:0 0 3px;font-size:14px}.pr{color:#168a05;font-weight:800}
 .tag{display:inline-block;background:#e4f7de;color:#14610a;border-radius:20px;padding:2px 8px;font-size:11px;font-weight:700;margin-top:4px}
-.filters{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:10px}@media(min-width:700px){.filters{grid-template-columns:repeat(5,1fr)}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}.chips button{flex:none;border:1px solid var(--ln);background:#fff;border-radius:20px;padding:7px 14px;font-weight:700}.chips button.on{background:var(--gr);border-color:var(--gr);color:#041006}
+.filters{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:10px}@media(min-width:700px){.filters{grid-template-columns:repeat(4,1fr)}}
 .f,.filters input,.filters select{width:100%;padding:10px;border:1px solid #b9cfbd;border-radius:11px;background:#fff;color:var(--tx)}.f:focus,.filters input:focus{outline:2px solid var(--gr)}
-.wide{grid-column:1/-1}
+.wide{grid-column:1/-1;width:100%}
 .note{border:1px dashed #8bbd90;background:#eaf6ea;border-radius:12px;padding:10px;font-size:13px}
+.pf{display:flex;gap:12px;align-items:center;background:#f1f5f1;border-radius:16px;padding:14px}.av{width:56px;height:56px;border-radius:50%;background:#0d2a14;border:2px solid var(--gr);color:var(--gr);display:grid;place-items:center;font-size:24px;font-weight:900}
 .mb{position:fixed;inset:0;background:#000b;z-index:50;display:none;align-items:flex-end;justify-content:center}.mb.on{display:flex}
 .md{background:#fff;width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px;position:relative}@media(min-width:700px){.mb{align-items:center}.md{border-radius:20px}}
 #mx{position:absolute;right:10px;top:6px;border:0;background:none;font-size:28px}
@@ -30,31 +36,35 @@ h2{font-size:20px;margin:20px 0 10px}
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:10px 0}.gal img,.gal video{width:100%;border-radius:10px;max-height:200px;object-fit:cover}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .msg{font-size:13px;margin-top:8px}.msg.er{color:#b3261e}.msg.ok{color:#14610a}
-@media(min-width:820px){body{padding-bottom:0}nav{position:static;background:none;border:0;padding:0 14px 8px;max-width:1200px;margin:auto;justify-content:flex-start;gap:6px}nav button{flex:none;display:flex;gap:6px;align-items:center;padding:8px 14px;border-radius:10px;font-size:14px}nav button.on{background:#12301a}}
+@media(min-width:820px){body{padding-bottom:0}#fab{bottom:20px}nav{position:static;background:var(--bk);border:0;padding:0 14px 8px;max-width:none;justify-content:flex-start;gap:6px}nav button{flex:none;display:flex;gap:6px;align-items:center;padding:8px 14px;border-radius:10px;font-size:14px;color:#a9bcab}nav button.on{background:#12301a;color:var(--gr)}.dk{display:flex!important}}
 </style></head><body>
 <header>
-<div class="top"><div class="brand" data-go="home"><img src="logo.png" alt="POYABZAL B2B"><span>POYABZAL <b>B2B</b></span></div>
+<div class="top"><div class="brand" data-go="home"><span class="mk"><img src="logo.png" alt="" onerror="this.parentNode.textContent='👟'"></span><span>POYABZAL <b>B2B</b></span></div>
 <div class="acts"><select id="lang"><option value="uz">UZ</option><option value="ru">RU</option><option value="en">EN</option></select><button class="btn g" id="authBtn"></button></div></div>
-<nav><button data-go="home"><span>⌂</span><i data-i="n_home"></i></button><button data-go="list"><span>▦</span><i data-i="n_list"></i></button><button id="postBtn"><span>＋</span><i data-i="n_post"></i></button><button data-go="chat"><span>✉</span><i data-i="n_chat"></i></button><button data-go="cab"><span>●</span><i data-i="n_cab"></i></button></nav>
+<nav><button data-go="home"><span>⌂</span><i data-i="n_home"></i></button><button class="dk" data-go="list"><span>▦</span><i data-i="n_list"></i></button><button data-go="fav"><span>♡</span><i data-i="n_fav"></i></button><button data-go="chat"><span>✉</span><i data-i="n_chat"></i></button><button data-go="cab"><span>●</span><i data-i="n_cab"></i></button></nav>
 </header>
 <main>
-<section class="v" id="v-home"><div class="hero"><h1 data-i="h_t"></h1><p data-i="h_p"></p><button class="btn g" data-go="list" data-i="h_b"></button> <button class="btn" id="postBtn2" data-i="n_post"></button><div class="cnt" id="cnt"></div></div>
-<h2 data-i="latest"></h2><div class="grid" id="gHome"></div></section>
+<section class="v" id="v-home">
+<div class="sbar"><span>🔍</span><input id="hq" data-ph="srch"><button class="btn g" id="hgo" data-i="find"></button></div>
+<div class="banner"><div><h1 data-i="h_t"></h1><p data-i="h_p"></p><button class="btn g" data-grp="all" data-i="see"></button><span class="cnt" id="cnt"></span></div><div class="big">👟</div></div>
+<div class="tiles" id="tiles"></div>
+<div class="sec"><h2 data-i="pop"></h2><a class="lnk" data-grp="all" data-i="all"></a></div><div class="grid" id="gHome"></div></section>
 
-<section class="v hide" id="v-list"><h2 data-i="n_list"></h2>
+<section class="v hide" id="v-list"><h2 data-i="n_list"></h2><div class="chips" id="chips"></div>
 <div class="filters">
 <input id="fq" class="wide" data-ph="search">
-<select id="ft"></select><select id="fc"></select><select id="fr"></select>
+<select id="fc"></select><select id="fr"></select>
 <input id="fmin" type="number" min="0" data-ph="pmin"><input id="fmax" type="number" min="0" data-ph="pmax">
 <input id="fs" data-ph="size"><input id="fcol" data-ph="color"><input id="fqty" type="number" min="0" data-ph="qty">
 <select id="fso"></select><button class="btn" id="fclear" data-i="clear"></button></div>
 <div class="note" data-i="imgnote"></div>
 <div class="grid" style="margin-top:10px" id="gList"></div><div id="empty" class="note hide"></div></section>
 
+<section class="v hide" id="v-fav"><h2 data-i="n_fav"></h2><div class="note" data-i="favSoon"></div></section>
 <section class="v hide" id="v-chat"><h2 data-i="n_chat"></h2><div class="note" data-i="soon"></div></section>
-
 <section class="v hide" id="v-cab"><h2 data-i="n_cab"></h2><div id="cabBody"></div></section>
 </main>
+<button id="fab" aria-label="+">＋</button>
 <div class="mb" id="mb"><div class="md"><button id="mx">×</button><div id="mbody"></div></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
@@ -66,12 +76,13 @@ const sb=supabase.createClient(SB_URL,SB_KEY);
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const clean=s=>String(s).replace(/[%,()*\\]/g," ").trim();
-let lang=localStorage.getItem("pb_lang")||"uz",user=null,view="home";
-const L={uz:{n_home:"Bosh sahifa",n_list:"E'lonlar",n_post:"Joylash",n_chat:"Chat",n_cab:"Kabinet",login:"Kirish",logout:"Chiqish",h_t:"Oyoq kiyim sanoati uchun bitta platforma",h_p:"Ishlab chiqaruvchi, ulgurji sotuvchi, xaridor, usta va yetkazib beruvchilar bir joyda.",h_b:"E'lonlarni ko'rish",latest:"Yangi e'lonlar",active:"faol e'lon",search:"Nom yoki tavsif bo'yicha qidirish",pmin:"Narx dan",pmax:"Narx gacha",size:"O'lcham (masalan 40)",color:"Rang",qty:"Kamida miqdor",allT:"Barcha turlar",allC:"Barcha kategoriyalar",allR:"Barcha viloyatlar",sN:"Yangilari",sL:"Narx: arzondan",sH:"Narx: qimmatdan",clear:"Tozalash",imgnote:"Rasm orqali qidirish: AI xizmati hali ulanmagan, shuning uchun tugma yo'q. Hozir kategoriya, rang va o'lcham bo'yicha qidiring.",none:"Mos e'lon topilmadi. Filtrlarni kamaytiring: narx oralig'ini kengaytiring yoki viloyat va rangni olib tashlang.",soon:"Chat keyingi bosqichda ishga tushadi. Hozircha e'londagi aloqa ma'lumoti orqali bog'laning.",loadErr:"E'lonlarni yuklab bo'lmadi: ",needLogin:"E'lon joylash uchun avval kiring.",email:"Email",pass:"Parol (kamida 6 belgi)",name:"Ism-familiya",signin:"Kirish",signup:"Ro'yxatdan o'tish",wait:"Kuting...",confirm:"Tasdiqlash havolasi emailingizga yuborildi. Xatdagi havolani bosing, so'ng kiring.",title:"E'lon nomi *",type:"E'lon turi",cat:"Kategoriya",desc:"Tavsif",price:"Narx (so'm)",region:"Viloyat",city:"Shahar / tuman",sizes:"O'lchamlar (40, 41, 42)",colr:"Rang",model:"Model",quantity:"Miqdor (juft)",files:"Rasm va video (rasm 10 MB, video 50 MB gacha)",save:"E'lonni saqlash",saving:"Yuklanmoqda",saved:"E'lon saqlandi",fileErr:"Fayl yuklanmadi",roles:"Mening rollarim",saveRoles:"Rollarni saqlash",rolesOk:"Rollar saqlandi",my:"Mening e'lonlarim",hideB:"Yashirish",showB:"Ko'rsatish",soldB:"Sotildi",delB:"O'chirish",delQ:"E'lon va uning rasmlari o'chiriladi. Davom etasizmi?",st_active:"Faol",st_hidden:"Yashirin",st_sold:"Sotilgan",noMy:"Hali e'lon yo'q. Pastdagi + tugmasi bilan birinchisini joylang.",cabNeed:"Kabinetni ko'rish uchun kiring.",contact:"Aloqa uchun ma'lumot e'lon tavsifida"},
-ru:{n_home:"Главная",n_list:"Объявления",n_post:"Разместить",n_chat:"Чат",n_cab:"Кабинет",login:"Войти",logout:"Выйти",h_t:"Единая платформа для обувной отрасли",h_p:"Производители, оптовики, покупатели, мастера и поставщики в одном месте.",h_b:"Смотреть объявления",latest:"Новые объявления",active:"активных объявлений",search:"Поиск по названию или описанию",pmin:"Цена от",pmax:"Цена до",size:"Размер (например 40)",color:"Цвет",qty:"Минимум пар",allT:"Все типы",allC:"Все категории",allR:"Все области",sN:"Новые",sL:"Цена: по возрастанию",sH:"Цена: по убыванию",clear:"Сбросить",imgnote:"Поиск по фото: ИИ-сервис пока не подключён, поэтому кнопки нет. Ищите по категории, цвету и размеру.",none:"Ничего не найдено. Ослабьте фильтры: расширьте диапазон цены или уберите область и цвет.",soon:"Чат появится на следующем этапе. Пока свяжитесь по контактам в объявлении.",loadErr:"Не удалось загрузить: ",needLogin:"Чтобы разместить объявление, войдите.",email:"Email",pass:"Пароль (от 6 символов)",name:"Имя и фамилия",signin:"Войти",signup:"Регистрация",wait:"Подождите...",confirm:"Ссылка подтверждения отправлена на email. Перейдите по ней, затем войдите.",title:"Название *",type:"Тип объявления",cat:"Категория",desc:"Описание",price:"Цена (сум)",region:"Область",city:"Город / район",sizes:"Размеры (40, 41, 42)",colr:"Цвет",model:"Модель",quantity:"Количество (пар)",files:"Фото и видео (фото до 10 МБ, видео до 50 МБ)",save:"Сохранить",saving:"Загрузка",saved:"Объявление сохранено",fileErr:"Файл не загружен",roles:"Мои роли",saveRoles:"Сохранить роли",rolesOk:"Роли сохранены",my:"Мои объявления",hideB:"Скрыть",showB:"Показать",soldB:"Продано",delB:"Удалить",delQ:"Объявление и его фото будут удалены. Продолжить?",st_active:"Активно",st_hidden:"Скрыто",st_sold:"Продано",noMy:"Объявлений пока нет. Нажмите + внизу.",cabNeed:"Войдите, чтобы открыть кабинет.",contact:"Контакты указаны в описании"},
-en:{n_home:"Home",n_list:"Listings",n_post:"Post",n_chat:"Chat",n_cab:"Account",login:"Log in",logout:"Log out",h_t:"One platform for the footwear industry",h_p:"Manufacturers, wholesalers, buyers, craftsmen and suppliers in one place.",h_b:"Browse listings",latest:"Latest listings",active:"active listings",search:"Search by title or description",pmin:"Price from",pmax:"Price to",size:"Size (e.g. 40)",color:"Color",qty:"Minimum pairs",allT:"All types",allC:"All categories",allR:"All regions",sN:"Newest",sL:"Price: low to high",sH:"Price: high to low",clear:"Clear",imgnote:"Search by photo: the AI service is not connected yet, so there is no button. Search by category, color and size for now.",none:"No listings found. Loosen the filters: widen the price range or remove region and color.",soon:"Chat arrives in the next stage. For now use the contact details in the listing.",loadErr:"Could not load listings: ",needLogin:"Log in to post a listing.",email:"Email",pass:"Password (6+ characters)",name:"Full name",signin:"Log in",signup:"Sign up",wait:"Please wait...",confirm:"A confirmation link was sent to your email. Open it, then log in.",title:"Title *",type:"Listing type",cat:"Category",desc:"Description",price:"Price (UZS)",region:"Region",city:"City / district",sizes:"Sizes (40, 41, 42)",colr:"Color",model:"Model",quantity:"Quantity (pairs)",files:"Photos and video (photo up to 10 MB, video up to 50 MB)",save:"Save listing",saving:"Uploading",saved:"Listing saved",fileErr:"File not uploaded",roles:"My roles",saveRoles:"Save roles",rolesOk:"Roles saved",my:"My listings",hideB:"Hide",showB:"Show",soldB:"Mark sold",delB:"Delete",delQ:"The listing and its photos will be deleted. Continue?",st_active:"Active",st_hidden:"Hidden",st_sold:"Sold",noMy:"No listings yet. Tap + below to post your first.",cabNeed:"Log in to open your account.",contact:"Contact details are in the description"}};
+let lang=localStorage.getItem("pb_lang")||"uz",user=null,view="home",grp="all";
+const L={uz:{n_home:"Bosh sahifa",n_list:"E'lonlar",n_post:"Joylash",n_fav:"Sevimlilar",n_chat:"Chatlar",n_cab:"Profil",login:"Kirish",logout:"Chiqish",h_t:"Sifatli poyabzal. Yangi imkoniyatlar!",h_p:"Ishlab chiqaruvchi, ulgurji sotuvchi, xaridor, usta va yetkazib beruvchilar bir joyda.",srch:"Qidiruv...",find:"Qidirish",see:"Ko'rish",pop:"Yangi e'lonlar",all:"Barchasi",g_all:"Barchasi",g_shoes:"Poyabzal (savdo)",g_jobs:"Ish o'rinlari",g_serv:"Xizmatlar",g_equip:"Uskunalar",g_mat:"Xomashyo",g_inv:"Investorlar",active:"faol e'lon",cntl:"e'lon",search:"Nom yoki tavsif bo'yicha qidirish",pmin:"Narx dan",pmax:"Narx gacha",size:"O'lcham (masalan 40)",color:"Rang",qty:"Kamida miqdor",allC:"Barcha kategoriyalar",allR:"Barcha viloyatlar",sN:"Yangilari",sL:"Narx: arzondan",sH:"Narx: qimmatdan",clear:"Tozalash",imgnote:"Rasm orqali qidirish: AI xizmati hali ulanmagan, shuning uchun tugma yo'q. Hozir kategoriya, rang va o'lcham bo'yicha qidiring.",none:"Mos e'lon topilmadi. Filtrlarni kamaytiring: narx oralig'ini kengaytiring yoki viloyat va rangni olib tashlang.",soon:"Chat keyingi bosqichda ishga tushadi. Hozircha e'londagi aloqa ma'lumoti orqali bog'laning.",favSoon:"Sevimlilar keyingi bosqichda qo'shiladi.",loadErr:"E'lonlarni yuklab bo'lmadi: ",needLogin:"E'lon joylash uchun avval kiring.",email:"Email",pass:"Parol (kamida 6 belgi)",name:"Ism-familiya",signin:"Kirish",signup:"Ro'yxatdan o'tish",wait:"Kuting...",confirm:"Tasdiqlash havolasi emailingizga yuborildi. Xatdagi havolani bosing, so'ng kiring.",title:"E'lon nomi *",type:"E'lon turi",cat:"Kategoriya",desc:"Tavsif",price:"Narx (so'm)",region:"Viloyat",city:"Shahar / tuman",sizes:"O'lchamlar (40, 41, 42)",colr:"Rang",model:"Model",quantity:"Miqdor (juft)",files:"Rasm va video (rasm 10 MB, video 50 MB gacha)",save:"E'lonni saqlash",saving:"Yuklanmoqda",saved:"E'lon saqlandi",fileErr:"Fayl yuklanmadi",roles:"Mening rollarim",saveRoles:"Rollarni saqlash",rolesOk:"Rollar saqlandi",my:"Mening e'lonlarim",hideB:"Yashirish",showB:"Ko'rsatish",soldB:"Sotildi",delB:"O'chirish",delQ:"E'lon va uning rasmlari o'chiriladi. Davom etasizmi?",st_active:"Faol",st_hidden:"Yashirin",st_sold:"Sotilgan",noMy:"Hali e'lon yo'q. Pastdagi + tugmasi bilan birinchisini joylang.",cabNeed:"Profilni ko'rish uchun kiring.",contact:"Aloqa uchun ma'lumot e'lon tavsifida"},
+ru:{n_home:"Главная",n_list:"Объявления",n_post:"Разместить",n_fav:"Избранное",n_chat:"Чаты",n_cab:"Профиль",login:"Войти",logout:"Выйти",h_t:"Качественная обувь. Новые возможности!",h_p:"Производители, оптовики, покупатели, мастера и поставщики в одном месте.",srch:"Поиск...",find:"Найти",see:"Смотреть",pop:"Новые объявления",all:"Все",g_all:"Все",g_shoes:"Обувь (продажа)",g_jobs:"Вакансии",g_serv:"Услуги",g_equip:"Оборудование",g_mat:"Сырьё",g_inv:"Инвесторы",active:"активных объявлений",cntl:"объявл.",search:"Поиск по названию или описанию",pmin:"Цена от",pmax:"Цена до",size:"Размер (например 40)",color:"Цвет",qty:"Минимум пар",allC:"Все категории",allR:"Все области",sN:"Новые",sL:"Цена: по возрастанию",sH:"Цена: по убыванию",clear:"Сбросить",imgnote:"Поиск по фото: ИИ-сервис пока не подключён, поэтому кнопки нет. Ищите по категории, цвету и размеру.",none:"Ничего не найдено. Ослабьте фильтры: расширьте диапазон цены или уберите область и цвет.",soon:"Чат появится на следующем этапе. Пока свяжитесь по контактам в объявлении.",favSoon:"Избранное появится на следующем этапе.",loadErr:"Не удалось загрузить: ",needLogin:"Чтобы разместить объявление, войдите.",email:"Email",pass:"Пароль (от 6 символов)",name:"Имя и фамилия",signin:"Войти",signup:"Регистрация",wait:"Подождите...",confirm:"Ссылка подтверждения отправлена на email. Перейдите по ней, затем войдите.",title:"Название *",type:"Тип объявления",cat:"Категория",desc:"Описание",price:"Цена (сум)",region:"Область",city:"Город / район",sizes:"Размеры (40, 41, 42)",colr:"Цвет",model:"Модель",quantity:"Количество (пар)",files:"Фото и видео (фото до 10 МБ, видео до 50 МБ)",save:"Сохранить",saving:"Загрузка",saved:"Объявление сохранено",fileErr:"Файл не загружен",roles:"Мои роли",saveRoles:"Сохранить роли",rolesOk:"Роли сохранены",my:"Мои объявления",hideB:"Скрыть",showB:"Показать",soldB:"Продано",delB:"Удалить",delQ:"Объявление и его фото будут удалены. Продолжить?",st_active:"Активно",st_hidden:"Скрыто",st_sold:"Продано",noMy:"Объявлений пока нет. Нажмите + внизу.",cabNeed:"Войдите, чтобы открыть профиль.",contact:"Контакты указаны в описании"},
+en:{n_home:"Home",n_list:"Listings",n_post:"Post",n_fav:"Favorites",n_chat:"Chats",n_cab:"Profile",login:"Log in",logout:"Log out",h_t:"Quality footwear. New opportunities!",h_p:"Manufacturers, wholesalers, buyers, craftsmen and suppliers in one place.",srch:"Search...",find:"Search",see:"Browse",pop:"Latest listings",all:"All",g_all:"All",g_shoes:"Footwear (sale)",g_jobs:"Jobs",g_serv:"Services",g_equip:"Equipment",g_mat:"Materials",g_inv:"Investors",active:"active listings",cntl:"listings",search:"Search by title or description",pmin:"Price from",pmax:"Price to",size:"Size (e.g. 40)",color:"Color",qty:"Minimum pairs",allC:"All categories",allR:"All regions",sN:"Newest",sL:"Price: low to high",sH:"Price: high to low",clear:"Clear",imgnote:"Search by photo: the AI service is not connected yet, so there is no button. Search by category, color and size for now.",none:"No listings found. Loosen the filters: widen the price range or remove region and color.",soon:"Chat arrives in the next stage. For now use the contact details in the listing.",favSoon:"Favorites arrive in the next stage.",loadErr:"Could not load listings: ",needLogin:"Log in to post a listing.",email:"Email",pass:"Password (6+ characters)",name:"Full name",signin:"Log in",signup:"Sign up",wait:"Please wait...",confirm:"A confirmation link was sent to your email. Open it, then log in.",title:"Title *",type:"Listing type",cat:"Category",desc:"Description",price:"Price (UZS)",region:"Region",city:"City / district",sizes:"Sizes (40, 41, 42)",colr:"Color",model:"Model",quantity:"Quantity (pairs)",files:"Photos and video (photo up to 10 MB, video up to 50 MB)",save:"Save listing",saving:"Uploading",saved:"Listing saved",fileErr:"File not uploaded",roles:"My roles",saveRoles:"Save roles",rolesOk:"Roles saved",my:"My listings",hideB:"Hide",showB:"Show",soldB:"Mark sold",delB:"Delete",delQ:"The listing and its photos will be deleted. Continue?",st_active:"Active",st_hidden:"Hidden",st_sold:"Sold",noMy:"No listings yet. Tap + below to post your first.",cabNeed:"Log in to open your profile.",contact:"Contact details are in the description"}};
 const t=k=>(L[lang]&&L[lang][k])||L.uz[k]||k;
 const LI={uz:1,ru:2,en:3};const lab=a=>a[LI[lang]];
+const GROUPS=[["all",[],"g_all",""],["shoes",["sell","buy"],"g_shoes","👟"],["jobs",["hire","job"],"g_jobs","👷"],["serv",["service","logistics"],"g_serv","🧵"],["equip",["equipment"],"g_equip","⚙️"],["mat",["material"],"g_mat","🟫"],["inv",["partner"],"g_inv","🤝"]];
 const TYPES=[["sell","Poyabzal sotish","Продажа обуви","Sell footwear"],["buy","Poyabzal sotib olish","Покупка обуви","Buy footwear"],["material","Xomashyo","Сырьё","Raw materials"],["equipment","Uskuna","Оборудование","Equipment"],["hire","Usta yoki ishchi izlash","Ищу мастера","Hiring workers"],["job","Ish qidirish","Ищу работу","Looking for work"],["service","Xizmat","Услуги","Services"],["logistics","Logistika","Логистика","Logistics"],["partner","Hamkorlik","Партнёрство","Partnership"]];
 const CATS=[["Erkaklar","Erkaklar","Мужская","Men's"],["Ayollar","Ayollar","Женская","Women's"],["Bolalar","Bolalar","Детская","Kids'"],["Sport","Sport","Спортивная","Sport"],["Botinka","Botinka","Ботинки","Boots"],["Boshqa","Boshqa","Другое","Other"]];
 const REG=["Toshkent shahri","Toshkent viloyati","Andijon","Buxoro","Farg'ona","Jizzax","Xorazm","Namangan","Navoiy","Qashqadaryo","Qoraqalpog'iston","Samarqand","Sirdaryo","Surxondaryo"];
@@ -79,19 +90,21 @@ const ROLES=[["manufacturer","Ishlab chiqaruvchi","Производитель","
 const tl=k=>{const a=TYPES.find(x=>x[0]===k);return a?lab(a):""};
 const cl=v=>{const a=CATS.find(x=>x[0]===v);return a?lab(a):(v||"")};
 const money=n=>n==null||n===""?"":Number(n).toLocaleString("ru-RU")+" so'm";
-function opts(arr,all,val){return (all?`<option value="">${esc(all)}</option>`:"")+arr.map(a=>`<option value="${esc(a[0])}"${a[0]===val?" selected":""}>${esc(Array.isArray(a)?lab(a):a)}</option>`).join("")}
+function opts(arr,all,val){return (all?`<option value="">${esc(all)}</option>`:"")+arr.map(a=>`<option value="${esc(a[0])}"${a[0]===val?" selected":""}>${esc(lab(a))}</option>`).join("")}
 const regOpts=(all,val)=>(all?`<option value="">${esc(all)}</option>`:"")+REG.map(r=>`<option${r===val?" selected":""}>${esc(r)}</option>`).join("");
 function modal(html){$("#mbody").innerHTML=html;$("#mb").classList.add("on")}
 const closeM=()=>$("#mb").classList.remove("on");
 function applyLang(){document.documentElement.lang=lang;$("#lang").value=lang;
  $$("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));$$("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
  const k=(id,h)=>{const e=$(id),v=e.value;e.innerHTML=h;e.value=v};
- k("#ft",opts(TYPES,t("allT")));k("#fc",opts(CATS,t("allC")));k("#fr",regOpts(t("allR")));
+ k("#fc",opts(CATS,t("allC")));k("#fr",regOpts(t("allR")));
  k("#fso",`<option value="n">${t("sN")}</option><option value="l">${t("sL")}</option><option value="h">${t("sH")}</option>`);
+ $("#tiles").innerHTML=GROUPS.slice(1).map(g=>`<button class="tile" data-grp="${g[0]}"><span>${g[3]}</span>${esc(t(g[2]))}</button>`).join("");
  $("#authBtn").textContent=user?t("logout"):t("login");show(view)}
+function chips(){$("#chips").innerHTML=GROUPS.map(g=>`<button data-grp="${g[0]}" class="${g[0]===grp?"on":""}">${esc(t(g[2]))}</button>`).join("")}
 function show(v){view=v;$$(".v").forEach(s=>s.classList.toggle("hide",s.id!=="v-"+v));
  $$("nav [data-go]").forEach(b=>b.classList.toggle("on",b.dataset.go===v));window.scrollTo(0,0);
- if(v==="home")loadHome();if(v==="list")loadList();if(v==="cab")renderCab()}
+ if(v==="home")loadHome();if(v==="list"){chips();loadList()}if(v==="cab")renderCab()}
 function card(p){return `<div class="card" data-id="${esc(p.id)}"><div class="pic">${p.image_url?`<img loading="lazy" src="${esc(p.image_url)}" alt="">`:"👟"}</div><div class="bd"><h3>${esc(p.title)}</h3><div class="pr">${esc(money(p.price))}</div>${p.listing_type?`<span class="tag">${esc(tl(p.listing_type))}</span>`:""}<div class="sm mu">${esc([p.city,p.region].filter(Boolean).join(", "))}</div></div></div>`}
 const COLS="id,title,description,price,city,region,category,listing_type,sizes,color,quantity,model,image_url,created_at";
 async function loadHome(){
@@ -101,9 +114,10 @@ async function loadHome(){
  $("#gHome").innerHTML=r.error?`<div class="note wide">${esc(t("loadErr")+r.error.message)}</div>`:(r.data||[]).map(card).join("")}
 async function loadList(){
  let q=sb.from("listings").select(COLS).eq("status","active");
- const v=id=>$(id).value.trim();
+ const v=id=>$(id).value.trim(),g=GROUPS.find(x=>x[0]===grp);
+ if(g&&g[1].length){if(grp==="shoes")q=q.or("listing_type.in.(sell,buy),listing_type.is.null");else q=q.in("listing_type",g[1])}
  if(v("#fq")){const s=clean(v("#fq"));q=q.or(`title.ilike.%${s}%,description.ilike.%${s}%`)}
- if(v("#ft"))q=q.eq("listing_type",v("#ft"));if(v("#fc"))q=q.eq("category",v("#fc"));if(v("#fr"))q=q.eq("region",v("#fr"));
+ if(v("#fc"))q=q.eq("category",v("#fc"));if(v("#fr"))q=q.eq("region",v("#fr"));
  if(v("#fmin"))q=q.gte("price",Number(v("#fmin")));if(v("#fmax"))q=q.lte("price",Number(v("#fmax")));
  if(v("#fs"))q=q.ilike("sizes","%"+clean(v("#fs"))+"%");if(v("#fcol"))q=q.ilike("color","%"+clean(v("#fcol"))+"%");
  if(v("#fqty"))q=q.gte("quantity",Number(v("#fqty")));
@@ -113,15 +127,19 @@ async function loadList(){
  $("#gList").innerHTML=(r.data||[]).map(card).join("");
  $("#empty").classList.toggle("hide",(r.data||[]).length>0);$("#empty").textContent=t("none")}
 let tm;["#fq","#fmin","#fmax","#fs","#fcol","#fqty"].forEach(i=>$(i).addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(loadList,350)}));
-["#ft","#fc","#fr","#fso"].forEach(i=>$(i).addEventListener("change",loadList));
-$("#fclear").onclick=()=>{["#fq","#ft","#fc","#fr","#fmin","#fmax","#fs","#fcol","#fqty"].forEach(i=>$(i).value="");$("#fso").value="n";loadList()};
+["#fc","#fr","#fso"].forEach(i=>$(i).addEventListener("change",loadList));
+$("#fclear").onclick=()=>{["#fq","#fc","#fr","#fmin","#fmax","#fs","#fcol","#fqty"].forEach(i=>$(i).value="");$("#fso").value="n";grp="all";chips();loadList()};
+$("#hgo").onclick=()=>{$("#fq").value=$("#hq").value.trim();grp="all";show("list")};
+$("#hq").addEventListener("keydown",e=>{if(e.key==="Enter")$("#hgo").click()});
 async function detail(id){
  const [a,m]=await Promise.all([sb.from("listings").select(COLS).eq("id",id).single(),sb.from("listing_media").select("media_type,public_url").eq("listing_id",id).order("created_at")]);
  if(a.error){modal(`<div class="msg er">${esc(a.error.message)}</div>`);return}
  const p=a.data,g=(m.data||[]).map(x=>x.media_type==="video"?`<video controls playsinline preload="metadata" src="${esc(x.public_url)}"></video>`:`<a href="${esc(x.public_url)}" target="_blank" rel="noopener"><img src="${esc(x.public_url)}" alt=""></a>`).join("");
  const rows=[[t("type"),tl(p.listing_type)],[t("cat"),cl(p.category)],[t("model"),p.model],[t("sizes"),p.sizes],[t("colr"),p.color],[t("quantity"),p.quantity],[t("region"),p.region],[t("city"),p.city]].filter(x=>x[1]||x[1]===0);
  modal(`<h3 style="margin:0 28px 4px 0">${esc(p.title)}</h3><div class="pr" style="font-size:18px">${esc(money(p.price))}</div><div class="gal">${g}</div>${rows.map(x=>`<div class="sm"><span class="mu">${esc(x[0])}:</span> ${esc(x[1])}</div>`).join("")}<p>${esc(p.description||"")}</p><div class="note">${esc(t("contact"))}</div>`)}
-document.addEventListener("click",e=>{const c=e.target.closest(".card[data-id]");if(c)detail(c.dataset.id);const g=e.target.closest("[data-go]");if(g)show(g.dataset.go)});
+document.addEventListener("click",e=>{const c=e.target.closest(".card[data-id]");if(c){detail(c.dataset.id);return}
+ const p=e.target.closest("[data-grp]");if(p){grp=p.dataset.grp;show("list");return}
+ const g=e.target.closest("[data-go]");if(g)show(g.dataset.go)});
 $("#mx").onclick=closeM;$("#mb").addEventListener("click",e=>{if(e.target.id==="mb")closeM()});
 $("#lang").onchange=e=>{lang=e.target.value;localStorage.setItem("pb_lang",lang);applyLang()};
 function authModal(){modal(`<h3 style="margin:0 28px 10px 0">POYABZAL B2B</h3><div class="fg"><div style="grid-column:1/-1"><label>${t("name")}</label><input class="f" id="aN"></div><div style="grid-column:1/-1"><label>${t("email")}</label><input class="f" id="aE" type="email"></div><div style="grid-column:1/-1"><label>${t("pass")}</label><input class="f" id="aP" type="password" minlength="6"></div></div><div class="row"><button class="btn g" id="aIn">${t("signin")}</button><button class="btn" id="aUp">${t("signup")}</button></div><div class="msg" id="aM"></div>`);
@@ -154,8 +172,8 @@ async function saveListing(){
   if(mt==="image"&&!first)first=url}
  if(first)await sb.from("listings").update({image_url:first}).eq("id",id).eq("user_id",user.id);
  b.disabled=false;
- if(bad.length){say(t("saved")+". "+t("fileErr")+": "+bad.join("; "),"er")}else{say(t("saved"),"ok");setTimeout(()=>{closeM();show("list")},700)}}
-$("#postBtn").onclick=postForm;$("#postBtn2").onclick=postForm;
+ if(bad.length){say(t("saved")+". "+t("fileErr")+": "+bad.join("; "),"er")}else{say(t("saved"),"ok");setTimeout(()=>{closeM();grp="all";show("list")},700)}}
+$("#fab").onclick=postForm;
 async function renderCab(){
  const box=$("#cabBody");
  if(!user){box.innerHTML=`<div class="note">${t("cabNeed")}</div><div class="row"><button class="btn g" id="cL">${t("login")}</button></div>`;$("#cL").onclick=authModal;return}
@@ -163,8 +181,9 @@ async function renderCab(){
  const [r,l]=await Promise.all([sb.from("pb2b_user_roles").select("role").eq("user_id",user.id),sb.from("listings").select("id,title,price,status,image_url,created_at").eq("user_id",user.id).order("created_at",{ascending:false})]);
  const have=new Set((r.data||[]).map(x=>x.role));
  const st={active:t("st_active"),hidden:t("st_hidden"),sold:t("st_sold")};
- box.innerHTML=`<div class="sm mu">${esc(user.email)}</div><h2>${t("roles")}</h2><div class="roles">${ROLES.map(a=>`<label><input type="checkbox" value="${a[0]}"${have.has(a[0])?" checked":""}>${esc(lab(a))}</label>`).join("")}</div><div class="row"><button class="btn g" id="rS">${t("saveRoles")}</button></div><div class="msg" id="rM">${r.error?esc(r.error.message):""}</div>
- <h2>${t("my")}</h2>${l.error?`<div class="msg er">${esc(l.error.message)}</div>`:(l.data||[]).length?(l.data).map(p=>`<div class="card" style="cursor:default;margin-bottom:8px;padding:10px"><b>${esc(p.title)}</b> <span class="tag">${esc(st[p.status]||p.status)}</span><div class="pr">${esc(money(p.price))}</div><div class="row">${p.status==="active"?`<button class="btn" data-st="hidden" data-id="${p.id}">${t("hideB")}</button><button class="btn" data-st="sold" data-id="${p.id}">${t("soldB")}</button>`:`<button class="btn" data-st="active" data-id="${p.id}">${t("showB")}</button>`}<button class="btn r" data-del="${p.id}">${t("delB")}</button></div></div>`).join(""):`<div class="note">${t("noMy")}</div>`}`;
+ box.innerHTML=`<div class="pf"><div class="av">${esc((user.email||"?")[0].toUpperCase())}</div><div><b>${esc(user.email)}</b><div class="sm mu">${(l.data||[]).length} ${t("cntl")}</div></div></div><h2>${t("roles")}</h2><div class="roles">${ROLES.map(a=>`<label><input type="checkbox" value="${a[0]}"${have.has(a[0])?" checked":""}>${esc(lab(a))}</label>`).join("")}</div><div class="row"><button class="btn g" id="rS">${t("saveRoles")}</button></div><div class="msg" id="rM">${r.error?esc(r.error.message):""}</div>
+ <h2>${t("my")}</h2>${l.error?`<div class="msg er">${esc(l.error.message)}</div>`:(l.data||[]).length?(l.data).map(p=>`<div class="card" style="cursor:default;margin-bottom:8px;padding:10px"><b>${esc(p.title)}</b> <span class="tag">${esc(st[p.status]||p.status)}</span><div class="pr">${esc(money(p.price))}</div><div class="row">${p.status==="active"?`<button class="btn" data-st="hidden" data-id="${p.id}">${t("hideB")}</button><button class="btn" data-st="sold" data-id="${p.id}">${t("soldB")}</button>`:`<button class="btn" data-st="active" data-id="${p.id}">${t("showB")}</button>`}<button class="btn r" data-del="${p.id}">${t("delB")}</button></div></div>`).join(""):`<div class="note">${t("noMy")}</div>`}<div class="row"><button class="btn g wide" id="lo">${t("logout")}</button></div>`;
+ $("#lo").onclick=()=>sb.auth.signOut();
  $("#rS").onclick=async()=>{const m=$("#rM");m.className="msg";m.textContent=t("wait");const want=new Set($$(".roles input:checked").map(x=>x.value));
   const add=[...want].filter(x=>!have.has(x)).map(x=>({user_id:user.id,role:x})),del=[...have].filter(x=>!want.has(x));
   if(add.length){const a=await sb.from("pb2b_user_roles").insert(add);if(a.error){m.className="msg er";m.textContent=a.error.message;return}}
